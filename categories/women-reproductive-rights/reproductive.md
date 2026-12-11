@@ -794,6 +794,11 @@ PAY WALL [https://www.nytimes.com/2026/08/09/nyregion/nyc-alexandria-ocasio-cort
 
 [https://www.theguardian.com/us-news/2026/aug/14/surrogate-baby-texas-parents](https://www.theguardian.com/us-news/2026/aug/14/surrogate-baby-texas-parents)
 
+2026-08-15 After scathing criticism from the GOP and conservative talking heads, AOC addressed criticism over freezing her eggs, noting the stark hypocrisy. 
+
+[https://www.youtube.com/watch?v=lgm4a70y4ag&list=WL&index=2](https://www.youtube.com/watch?v=lgm4a70y4ag&list=WL&index=2)
+
+
 2026-08-17 A judge ruled that Idaho must allow abortions when the pregnant person’s life is at risk. The judge wrote, “It is about self-preservation and the limit of the State’s power to make a woman suffer for the sake of an unborn child…A pregnant woman’s health is not a State resource to be allocated at the legislature’s whim”. 
 
 [https://idahocapitalsun.com/2026/08/13/idaho-judge-ruling-allows-abortion-if-it-protects-mothers-health-prevents-self-harm/](https://idahocapitalsun.com/2026/08/13/idaho-judge-ruling-allows-abortion-if-it-protects-mothers-health-prevents-self-harm/)

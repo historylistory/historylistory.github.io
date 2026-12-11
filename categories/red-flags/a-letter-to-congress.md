@@ -584,3 +584,7 @@ Look at these examples and ask yourself whether they represent the principles ou
 2026-11-25 Elon Musk received FCC approval to inundate the atmosphere with one million of his satellites. 
 
 2026-11-27 The United States Air Force Cloud one was hacked. 
+
+## 2026 December
+
+2026-12-02 Joe Rogan proclaimed he no longer wants to endorse politicians on his podcast. 

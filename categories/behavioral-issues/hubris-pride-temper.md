@@ -298,6 +298,12 @@ SUB WALL [https://www.politico.com/news/2026/08/02/rfk-jr-dana-bash-cnn-covid-01
 
 ### 2026 November
 
+2026-11-04 GOP candidate Anthony Constantino went unhinged, calling everyone an asshole during a press conference. 
+
+[https://talkingpointsmemo.com/news/gop-house-candidate-unloads-on-scumbags-as-he-spews-insults-and-curses-in-unhinged-election-night-rant](https://talkingpointsmemo.com/news/gop-house-candidate-unloads-on-scumbags-as-he-spews-insults-and-curses-in-unhinged-election-night-rant)
+
+[https://www.motherjones.com/politics/2026/11/anthony-constantino-congress-new-york-trump-post-election-crashout/](https://www.motherjones.com/politics/2026/11/anthony-constantino-congress-new-york-trump-post-election-crashout/)
+
 2026-11-05 Trump signed a proclamation making the Oval Office in its current condition a “historical landmark” so nobody can remove his tacky gold inlay décor. 
 
 [https://www.whitehouse.gov/presidential-actions/2026/11/establishment-of-the-oval-office-national-monument/](https://www.whitehouse.gov/presidential-actions/2026/11/establishment-of-the-oval-office-national-monument/)

@@ -882,3 +882,12 @@ THAT CASE AND CLIMATE RISK [https://www.spencerfane.com/insight/climate-change-o
 
 [https://www.yahoo.com/news/politics/articles/report-alleges-russian-hack-exposed-231508591.html](https://www.yahoo.com/news/politics/articles/report-alleges-russian-hack-exposed-231508591.html)
 
+### 2026 December
+
+2026-12-08 It was leaked that the Trump administration planned to use TikTok lawsuit money to pay for Trump’s Triumphal Arch over Arlington. 
+
+[https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch](https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch)
+
+[https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say](https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say)
+
+[https://www.reuters.com/world/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-2026-12-11/](https://www.reuters.com/world/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-2026-12-11/)

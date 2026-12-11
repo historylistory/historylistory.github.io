@@ -895,3 +895,18 @@ TIMESTAMP 7:48 [https://www.youtube.com/watch?v=eAH1glXJFG4&list=WL&index=1&t=50
 [https://stereogum.com/2515552/turnstiles-washington-monument-show-was-a-sight-to-behold/reviews/concert-review](https://stereogum.com/2515552/turnstiles-washington-monument-show-was-a-sight-to-behold/reviews/concert-review)
 
 [https://www.pastemagazine.com/music/turnstile/turnstile-raises-over-200k-for-palestine-sudan-and-lebanon-with-washington-monument-show](https://www.pastemagazine.com/music/turnstile/turnstile-raises-over-200k-for-palestine-sudan-and-lebanon-with-washington-monument-show)
+
+### 2026 December
+
+2026-12-11 Gadi Eisenkot ousted Netanyahu, but Palestinians fear he will continue Israels reign of colonialism and genocide in Gaza. 
+
+[https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live](https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live)
+
+[https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-handover-meeting-wraps-up-after-90-minutes/](https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-handover-meeting-wraps-up-after-90-minutes/)
+
+[https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html](https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html)
+
+[https://www.youtube.com/watch?v=oZuoVmyC3Kk&list=WL&index=4&t=47s](https://www.youtube.com/watch?v=oZuoVmyC3Kk&list=WL&index=4&t=47s)
+
+[https://www.youtube.com/watch?v=pNtQzHJaYJM&list=WL&index=10](https://www.youtube.com/watch?v=pNtQzHJaYJM&list=WL&index=10)
+

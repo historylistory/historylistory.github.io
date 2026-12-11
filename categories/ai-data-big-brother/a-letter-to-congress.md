@@ -541,7 +541,7 @@ Technology should serve the public—not become a tool for political retaliation
 
 2026-10-30 Stocks massively crashed, wiping out $1TRN as the AI bubble burst in the US. 
 
-### 2026 November
+## 2026 November
 
 2026-11-10 The Senate advanced a bill to speed up permit review for infrastructure projects, like data centers.
 
@@ -586,4 +586,14 @@ Technology should serve the public—not become a tool for political retaliation
 
 2026-11-25 Elon Musk received FCC approval to inundate the atmosphere with one million of his satellites. 
 
+2026-11-26 the UK’s Department for Work and Pensions was hacked by an AI-enabled cyberattack. 
+
 2026-11-27 The United States Air Force Cloud one was hacked. 
+
+## 2026 December
+
+2026-12-03 Jensen Huang repeatedly claimed ignorance during testimony over how Nvidia was ran, basic knowledge of his computer chips, and even awareness of his own security clearance. 
+
+2026-12-10 An AI-assisted cyberattack hacked into government databases and unemployment claims in 17 states. 
+
+2026-12-10 SpaceX won the vote to build a $50BN Colossus 3 data center in Cochise County, AZ despite great opposition, even ignoring the Arizona Attorney General. 

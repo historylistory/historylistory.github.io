@@ -587,3 +587,14 @@ PAY WALL [https://www.washingtonpost.com/national-security/2026/09/18/more-us-tr
 [https://www.wsj.com/world/middle-east/u-s-aircraft-evacuated-from-second-u-k-base-due-to-iran-threat-835a8b58](https://www.wsj.com/world/middle-east/u-s-aircraft-evacuated-from-second-u-k-base-due-to-iran-threat-835a8b58)
 
 [https://www.military.com/us-air-force-evacuates-aircraft-from-a-base-in-england-because-of-a-threat-us-official-says](https://www.military.com/us-air-force-evacuates-aircraft-from-a-base-in-england-because-of-a-threat-us-official-says)
+
+### 2026 December
+
+2026-12-04 A US F16 fighter jet was shot down over the Strait of Hormuz by friendly fire. 
+
+[https://www.youtube.com/watch?v=wiE5XPXBbX4&list=WL&index=5](https://www.youtube.com/watch?v=wiE5XPXBbX4&list=WL&index=5)
+
+[https://www.militarytimes.com/opinion/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/](https://www.militarytimes.com/opinion/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/)
+
+[https://www.cnn.com/2026/12/08/politics/trump-friendly-fire-pentagon-rebrand](https://www.cnn.com/2026/12/08/politics/trump-friendly-fire-pentagon-rebrand)
+

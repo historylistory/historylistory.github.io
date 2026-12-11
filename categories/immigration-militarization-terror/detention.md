@@ -602,3 +602,9 @@ HAPPENED IN 2019 AS WELL [https://www.pbs.org/newshour/nation/ice-force-feeding-
 
 [https://www.youtube.com/watch?v=_lkIgev4PTk&list=WL&index=3](https://www.youtube.com/watch?v=_lkIgev4PTk&list=WL&index=3)
 
+### 2026 December
+
+2026-12-05 Professor Maryam Tahmasebi, a woman who’s been held in Dilley with her son for 8 months, wrote about conditions to Connect on MS Now. 
+
+[https://www.youtube.com/watch?v=jXRCH8ntHsk&list=WL&index=1&t=351s](https://www.youtube.com/watch?v=jXRCH8ntHsk&list=WL&index=1&t=351s)
+

@@ -840,3 +840,12 @@ TIMESTAMP 7:50 [https://www.youtube.com/watch?v=H5VxuVNEn4w&list=WL&index=1](htt
 
 [https://www.whas11.com/video/news/politics/national-politics/trump-administration-proposes-changes-to-snap-benefits/417-9ad27783-bd22-4a66-b0c8-faada3439761](https://www.whas11.com/video/news/politics/national-politics/trump-administration-proposes-changes-to-snap-benefits/417-9ad27783-bd22-4a66-b0c8-faada3439761)
 
+2026-11-30 Cincinnati Public Schools started implementing “safe sleep” lots for families living in their cars due to rising costs, while Secretary of Education Linda McMahon evaded questions about rising education costs. 
+
+[https://www.youtube.com/watch?v=hq-mvGn79EQ&list=WL&index=8](https://www.youtube.com/watch?v=hq-mvGn79EQ&list=WL&index=8)
+
+[https://www.wbur.org/hereandnow/2025/11/20/homeless-students](https://www.wbur.org/hereandnow/2025/11/20/homeless-students)
+
+[https://www.wlwt.com/article/cincinnati-public-schools-safe-sleep-lot-homeless-families/69016370](https://www.wlwt.com/article/cincinnati-public-schools-safe-sleep-lot-homeless-families/69016370)
+
+[https://www.edweek.org/policy-politics/mcmahon-still-wants-to-relocate-special-ed-and-other-budget-hearing-takeaways/2026/04](https://www.edweek.org/policy-politics/mcmahon-still-wants-to-relocate-special-ed-and-other-budget-hearing-takeaways/2026/04)

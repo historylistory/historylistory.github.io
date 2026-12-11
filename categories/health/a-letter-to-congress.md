@@ -755,3 +755,10 @@ Taken together, these actions and statements suggest a lack of compassion and re
 
 
 2026-11-26 After Iowa detonated toxic lead, JD Vance blamed Obama for kicking “the can down the road” by not doing the detonation sooner. 
+
+## 2026 December
+
+
+2026-12-01 More cases were reported of GLP-1 drugs causing vision loss. 
+
+2026-12-02 A newborn baby died of congenital measles for the first time since the outbreak.

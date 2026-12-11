@@ -318,3 +318,7 @@ The following sections outline my concerns in greater detail. Some of the inform
 15) UNKNOWN DATE: “If you are still claiming this is a ‘lump of cells’ you’re a retard and a liar…”
 16) UNKNOWN DATE: “Another arrest for the Jan 6 intrusion into the capitol. So strange how SO MANY of them are turning out to be Democrat and BLM, right?...”
 17) PENTAGON STATEMENT, “Mr. Higgins is a valued member of the Secretary’s team and does an outstanding job serving as a Senior Advisor. He has been completely focused on the spiritual health of our troops and the historic establishment of the Office of Religious Affairs”. Sean Parnell
+
+## 2026 November
+
+2026-11-27 GOP candidate Anthony Constantino released an AI-generated music video featuring a tuxedo-wearing frog singing “I’m not gay” repeatedly over photos of him and political graphics. 

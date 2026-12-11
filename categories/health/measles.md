@@ -113,3 +113,13 @@ PAY WALL [https://www.washingtonpost.com/health/2026/08/28/measles-death-pennsyl
 
 PAY WALL [https://www.nytimes.com/2026/10/05/nyregion/measles-emergency-new-york-state-hochul.html](https://www.nytimes.com/2026/10/05/nyregion/measles-emergency-new-york-state-hochul.html)
 
+### 2026 December
+
+2026-12-02 A newborn baby died of congenital measles for the first time since the outbreak.
+
+[https://www.youtube.com/watch?v=3BHpuNQ8F00&list=WL&index=6](https://www.youtube.com/watch?v=3BHpuNQ8F00&list=WL&index=6)
+
+[https://www.wpr.org/news/infant-dies-congenital-measles-growing-wisconsin-outbreak](https://www.wpr.org/news/infant-dies-congenital-measles-growing-wisconsin-outbreak)
+
+[https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak](https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak)
+

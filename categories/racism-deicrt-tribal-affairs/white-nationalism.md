@@ -622,3 +622,9 @@ PAY WALL [https://www.washingtonpost.com/nation/2026/09/14/florida-candidate-mar
 16) UNKNOWN DATE: “Another arrest for the Jan 6 intrusion into the capitol. So strange how SO MANY of them are turning out to be Democrat and BLM, right?...”
 17) PENTAGON STATEMENT, “Mr. Higgins is a valued member of the Secretary’s team and does an outstanding job serving as a Senior Advisor. He has been completely focused on the spiritual health of our troops and the historic establishment of the Office of Religious Affairs”. Sean Parnell
 
+### 2026 December
+
+2026-12-04 A man embedded with Patriot Front for years revealed how they operate. 
+
+[https://www.youtube.com/watch?v=Sg2nHNO6Eu0&list=WL&index=3&t=29s](https://www.youtube.com/watch?v=Sg2nHNO6Eu0&list=WL&index=3&t=29s)
+

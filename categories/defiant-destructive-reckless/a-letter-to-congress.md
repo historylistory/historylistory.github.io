@@ -695,3 +695,11 @@ Please do not respond with slogans or partisan deflection. The American people d
 2026-11-24 The CIA was hacked. 
 
 2026-11-24 The FBI NCIC crime database was hacked. 
+
+## 2026 December
+
+2026-12-04 A US F16 fighter jet was shot down over the Strait of Hormuz by friendly fire. 
+
+2026-12-08 It was leaked that the Trump administration planned to use TikTok lawsuit money to pay for Trump’s Triumphal Arch over Arlington. 
+
+2026-12-10 SpaceX won the vote to build a $50BN Colossus 3 data center in Cochise County, AZ despite great opposition, even ignoring the Arizona Attorney General. 

@@ -886,3 +886,9 @@ How can you support a political movement that repeatedly enables and elevates wh
 17) PENTAGON STATEMENT, “Mr. Higgins is a valued member of the Secretary’s team and does an outstanding job serving as a Senior Advisor. He has been completely focused on the spiritual health of our troops and the historic establishment of the Office of Religious Affairs”. Sean Parnell
 
 2026-10-28 Conservative influencer and Project Veritas founder James O’Keefe was charged with voter fraud and identity theft after he dressed like a Muslim and tried to videotape alleged voter fraud in Minnesota. 
+
+## 2026 December
+
+2026-12-04 A man embedded with Patriot Front for years revealed how they operate. 
+
+2026-12-08 The EEOC stopped tracking diversity data, saying it discriminates against white men.

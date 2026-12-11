@@ -396,3 +396,18 @@ TIMESTAMP 11:05 [https://www.youtube.com/watch?v=YThcfluu8f8&list=WL&index=5](ht
 [https://www.iflscience.com/fcc-approves-musks-plan-for-a-million-satellites-as-experts-warn-of-environmental-disaster-and-the-end-of-the-night-sky-85292](https://www.iflscience.com/fcc-approves-musks-plan-for-a-million-satellites-as-experts-warn-of-environmental-disaster-and-the-end-of-the-night-sky-85292)
 
 [https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/](https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/)
+
+### 2026 December
+
+2026-12-03 Jensen Huang repeatedly claimed ignorance during testimony over how Nvidia was ran, basic knowledge of his computer chips, and even awareness of his own security clearance. 
+
+[https://www.motherjones.com/politics/2026/12/jensen-huang-congress-testimony-nvidia-megaspeed-senate/](https://www.motherjones.com/politics/2026/12/jensen-huang-congress-testimony-nvidia-megaspeed-senate/)
+
+[https://www.ms.now/morning-joe/watch/not-convincing-joe-blasts-jensen-huang-for-pleading-ignorance-2523702339712](https://www.ms.now/morning-joe/watch/not-convincing-joe-blasts-jensen-huang-for-pleading-ignorance-2523702339712)
+
+[https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+
+[https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/](https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/)
+
+[https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/](https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/)
+

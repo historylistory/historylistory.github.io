@@ -188,3 +188,15 @@ permalink: /categories/foreign-affairs-isolation/canada/
 
 [https://www.pbs.org/newshour/world/how-alberta-separatism-went-from-fringe-cause-to-referendum](https://www.pbs.org/newshour/world/how-alberta-separatism-went-from-fringe-cause-to-referendum)
 
+### 2026 November
+
+2026-11-26 Canadians petitioned their government to remove the US ambassador Pete Hoekstra. 
+
+[https://michiganadvance.com/2026/12/06/nearly-286000-canadians-sign-petition-calling-for-pete-hoekstras-removal-as-u-s-ambassador/](https://michiganadvance.com/2026/12/06/nearly-286000-canadians-sign-petition-calling-for-pete-hoekstras-removal-as-u-s-ambassador/)
+
+[https://thehill.com/homenews/administration/6244968-petition-expel-us-ambassador-hoekstra/](https://thehill.com/homenews/administration/6244968-petition-expel-us-ambassador-hoekstra/)
+
+[https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition](https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition)
+
+[https://www.youtube.com/watch?v=Zn7rL99aZNI&list=WL&index=11](https://www.youtube.com/watch?v=Zn7rL99aZNI&list=WL&index=11)
+

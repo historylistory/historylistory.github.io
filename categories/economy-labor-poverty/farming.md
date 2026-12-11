@@ -169,6 +169,15 @@ STATEMENT FROM THE NATIONAL CHICKEN COUNCIL [https://www.nationalchickencouncil.
 
 [https://www.usda.gov/about-usda/news/press-releases/2025/12/08/trump-administration-announces-12-billion-farmer-bridge-payments-american-farmers-impacted-unfair](https://www.usda.gov/about-usda/news/press-releases/2025/12/08/trump-administration-announces-12-billion-farmer-bridge-payments-american-farmers-impacted-unfair)
 
+### 2026 February
+
+
+2026-02-17 Data showed that US agriculture lost 15000 farms in 2025. 
+
+[https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634](https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634)
+
+[https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms](https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms)
+
 ### 2026 March
 
 2026-03-08 Billion-dollar farm subsidies for the top 2% of farmers.
@@ -390,3 +399,5 @@ ARTICLE FROM 2014 [https://www.pbs.org/video/njtoday-booker-disagrees-passage-fa
 [https://san.com/cc/cattle-associations-say-ice-enforcement-has-chilling-effect-on-ag-community-beef-prices/](https://san.com/cc/cattle-associations-say-ice-enforcement-has-chilling-effect-on-ag-community-beef-prices/)
 
 [https://nebraskapublicmedia.org/en/news/news-articles/cattle-industry-groups-say-ice-activity-ripples-through-supply-chains/](https://nebraskapublicmedia.org/en/news/news-articles/cattle-industry-groups-say-ice-activity-ripples-through-supply-chains/)
+
+

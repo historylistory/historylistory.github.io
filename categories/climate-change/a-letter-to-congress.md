@@ -575,3 +575,7 @@ Americans deserve clean air, safe water, protected public lands, and a governmen
 2026-11-25 Huge king tides threatened the West coast. 
 
 2026-11-25 Elon Musk received FCC approval to inundate the atmosphere with one million of his satellites. 
+
+## 2026 December
+
+2026-12-10 SpaceX won the vote to build a $50BN Colossus 3 data center in Cochise County, AZ despite great opposition, even ignoring the Arizona Attorney General. 

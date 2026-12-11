@@ -155,3 +155,14 @@ GOOD COMMENTARY VIDEO [https://www.youtube.com/watch?v=WOpAb5iIvCw&list=WL&index
 [https://thehill.com/opinion/robbys-radar/6120674-sanders-anti-welfare-ad-backlash/](https://thehill.com/opinion/robbys-radar/6120674-sanders-anti-welfare-ad-backlash/)
 
 TIMESTAMP 7:50 [https://www.youtube.com/watch?v=H5VxuVNEn4w&list=WL&index=1](https://www.youtube.com/watch?v=H5VxuVNEn4w&list=WL&index=1)
+
+### 2026 December
+
+2026-12-08 The EEOC stopped tracking diversity data, saying it discriminates against white men.
+
+[https://www.usatoday.com/story/money/2026/12/08/trump-administration-halts-diversity-data-collection/91583942007/](https://www.usatoday.com/story/money/2026/12/08/trump-administration-halts-diversity-data-collection/91583942007/)
+
+[https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment)
+
+[https://www.fisherphillips.com/en/insights/insights/eeoc-ends-workforce-race-and-sex-reporting](https://www.fisherphillips.com/en/insights/insights/eeoc-ends-workforce-race-and-sex-reporting)
+

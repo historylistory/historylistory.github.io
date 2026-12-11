@@ -696,3 +696,14 @@ SUB WALL [https://www.cnn.com/2026/11/06/politics/stephen-miller-trump-susie-wil
 [https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/](https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/)
 
 [https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure](https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure)
+
+### 2026 December more rats jump ship
+
+2026-12-02 Joe Rogan proclaimed he no longer wants to endorse politicians on his podcast. 
+
+[https://www.youtube.com/watch?v=npIXerzPl5I&list=WL&index=7](https://www.youtube.com/watch?v=npIXerzPl5I&list=WL&index=7)
+
+[https://newrepublic.com/post/218535/joe-rogan-fit-losing-rank-top-podcast-politics](https://newrepublic.com/post/218535/joe-rogan-fit-losing-rank-top-podcast-politics)
+
+[https://www.usatoday.com/story/entertainment/internet-culture/podcasts-digital-shows/2026/12/02/joe-rogan-podcast-politicians-trump/93052382007/](https://www.usatoday.com/story/entertainment/internet-culture/podcasts-digital-shows/2026/12/02/joe-rogan-podcast-politicians-trump/93052382007/)
+

@@ -439,3 +439,5 @@ budget untouched through the end of 2026.
 2026-11-10 ICE “lost” an 8-year-old immigrant child. 
 
 2026-11-11 The Trump administration proposed changes to further remove SNAP benefits and further toughen restrictions.  
+
+2026-11-30 Cincinnati Public Schools started implementing “safe sleep” lots for families living in their cars due to rising costs, while Secretary of Education Linda McMahon evaded questions about rising education costs. 

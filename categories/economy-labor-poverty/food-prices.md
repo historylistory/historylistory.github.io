@@ -76,6 +76,14 @@ SUB WALL [https://www.politico.com/news/2022/04/27/meatpacking-ceos-congress-hea
 
 [https://nebraskaexaminer.com/briefs/agencies-groups-reach-out-to-tyson-workers-as-lexington-beef-plant-closure-nears/](https://nebraskaexaminer.com/briefs/agencies-groups-reach-out-to-tyson-workers-as-lexington-beef-plant-closure-nears/)
 
+### 2026 February
+
+2026-02-17 Data showed that US agriculture lost 15000 farms in 2025. 
+
+[https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634](https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634)
+
+[https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms](https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms)
+
 ### 2026 April
 
 2026-04-21 The DOJ opened an investigation into whether meat packers were colluding with fixed prices or manipulating the market. See 2022 when the Biden Administration often publicly criticized the “Big Four” for manipulating the markets. 
@@ -268,3 +276,6 @@ INTERVIEW ON CBS TEXAS: [https://www.youtube.com/watch?v=UsM5J0lsNaU&list=WL&ind
 [https://nz.news.yahoo.com/trumps-snap-cuts-decimated-food-120018079.html](https://nz.news.yahoo.com/trumps-snap-cuts-decimated-food-120018079.html)
 
 [https://www.whas11.com/video/news/politics/national-politics/trump-administration-proposes-changes-to-snap-benefits/417-9ad27783-bd22-4a66-b0c8-faada3439761](https://www.whas11.com/video/news/politics/national-politics/trump-administration-proposes-changes-to-snap-benefits/417-9ad27783-bd22-4a66-b0c8-faada3439761)
+
+
+

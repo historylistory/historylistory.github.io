@@ -166,3 +166,15 @@ permalink: /categories/economy-labor-poverty/social-security-retirement/
 
 [https://finance.yahoo.com/economy/policy/articles/treasury-secretary-scott-bessent-tripling-112601376.html](https://finance.yahoo.com/economy/policy/articles/treasury-secretary-scott-bessent-tripling-112601376.html)
 
+### 2026 December
+
+2026-12-11 The US Labor Department finalized a law allowing 401ks to include private equity and bitcoin. 
+
+[https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/](https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/)
+
+[https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html](https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html)
+
+[https://www.findlaw.com/legalblogs/consumer-protection/dol-finalizes-rule-making-it-easier-to-put-crypto-and-private-equity-in-your-401k/](https://www.findlaw.com/legalblogs/consumer-protection/dol-finalizes-rule-making-it-easier-to-put-crypto-and-private-equity-in-your-401k/)
+
+[https://www.cbsnews.com/news/401k-rule-change-retirement-savings-alternative-investment/](https://www.cbsnews.com/news/401k-rule-change-retirement-savings-alternative-investment/)
+

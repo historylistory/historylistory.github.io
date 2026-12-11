@@ -282,3 +282,15 @@ TIMESTAMP 22:30 [https://www.youtube.com/watch?v=PUPuhlJ3IuE](https://www.youtub
 [https://naacp.org/articles/trump-administration-attempts-massive-power-grab-defense-musks-xai](https://naacp.org/articles/trump-administration-attempts-massive-power-grab-defense-musks-xai)
 
 THE LAWSUIT, April 14 2026 [https://naacp.org/articles/naacp-sues-xai-illegal-pollution-data-center-power-plant](https://naacp.org/articles/naacp-sues-xai-illegal-pollution-data-center-power-plant)
+
+
+### 2026 December
+
+2026-12-08 The EEOC stopped tracking diversity data, saying it discriminates against white men.
+
+[https://www.usatoday.com/story/money/2026/12/08/trump-administration-halts-diversity-data-collection/91583942007/](https://www.usatoday.com/story/money/2026/12/08/trump-administration-halts-diversity-data-collection/91583942007/)
+
+[https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment)
+
+[https://www.fisherphillips.com/en/insights/insights/eeoc-ends-workforce-race-and-sex-reporting](https://www.fisherphillips.com/en/insights/insights/eeoc-ends-workforce-race-and-sex-reporting)
+

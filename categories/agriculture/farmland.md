@@ -34,6 +34,15 @@ permalink: /categories/agriculture/farmland/
 
 [https://www.tiktok.com/@abcnews/video/7565576442587761933](https://www.tiktok.com/@abcnews/video/7565576442587761933)
 
+### 2026 February
+
+2026-02-17 Data showed that US agriculture lost 15000 farms in 2025. 
+
+[https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634](https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634)
+
+[https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms](https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms)
+
+
 ### 2026 June
 
 2026-06-11 Trump further advocated on Fox that he wanted the Chinese Communist Party to continue buying up American farmland. 
@@ -63,4 +72,5 @@ permalink: /categories/agriculture/farmland/
 [https://www.usda.gov/about-usda/news/press-releases/2026/07/24/usda-announces-phased-reopening-southern-ports-livestock-trade](https://www.usda.gov/about-usda/news/press-releases/2026/07/24/usda-announces-phased-reopening-southern-ports-livestock-trade)
 
 [https://www.cpac.org/post/usda-announces-plan-to-re-open-southern-border-for-cattle-trade](https://www.cpac.org/post/usda-announces-plan-to-re-open-southern-border-for-cattle-trade)
+
 

@@ -510,3 +510,7 @@ https://www.politico.com/news/2026/03/23/mattis-ending-iran-war-now-cede-hormuz-
 2026-11-11 Hegseth and his entourage were yelled at by a guard for breaking silence and giggling at the Tomb of the Unknown Soldier. Later Hegseth awarded the guard. 
 
 2026-11-27 The United States Air Force Cloud one was hacked. 
+
+## 2026 December
+
+2026-12-04 A US F16 fighter jet was shot down over the Strait of Hormuz by friendly fire. 

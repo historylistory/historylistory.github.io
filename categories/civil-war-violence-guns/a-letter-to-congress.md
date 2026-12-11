@@ -774,3 +774,7 @@ OPINION: What he failed to mention was Charlie Kirk’s 503(c) Turning Point is 
 
 
 2026-11-26 After Iowa detonated toxic lead, JD Vance blamed Obama for kicking “the can down the road” by not doing the detonation sooner. 
+
+## 2026 December
+
+2026-12-02 Joe Rogan proclaimed he no longer wants to endorse politicians on his podcast. 

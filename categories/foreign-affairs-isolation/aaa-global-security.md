@@ -247,6 +247,12 @@ PAY WALL [https://www.washingtonpost.com/national-security/2026/11/24/hackers-br
 
 [https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/](https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/)
 
+2026-11-26 the UK’s Department for Work and Pensions was hacked by an AI-enabled cyberattack. 
+
+[https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986](https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986)
+
+[https://www.bbc.com/news/articles/cmlyeqd14d7qo](https://www.bbc.com/news/articles/cmlyeqd14d7qo)
+
 2026-11-27 The United States Air Force Cloud one was hacked. 
 
 [https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/](https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/)
@@ -254,3 +260,28 @@ PAY WALL [https://www.washingtonpost.com/national-security/2026/11/24/hackers-br
 [https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/](https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/)
 
 [https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure](https://www.france24.com/en/americas/20261128-us-military-cloud-platform-reportedly-hacked-as-pentagon-insists-systems-are-secure)
+
+### 2026 December
+
+2026-12-03 Jensen Huang repeatedly claimed ignorance during testimony over how Nvidia was ran, basic knowledge of his computer chips, and even awareness of his own security clearance. 
+
+[https://www.motherjones.com/politics/2026/12/jensen-huang-congress-testimony-nvidia-megaspeed-senate/](https://www.motherjones.com/politics/2026/12/jensen-huang-congress-testimony-nvidia-megaspeed-senate/)
+
+[https://www.ms.now/morning-joe/watch/not-convincing-joe-blasts-jensen-huang-for-pleading-ignorance-2523702339712](https://www.ms.now/morning-joe/watch/not-convincing-joe-blasts-jensen-huang-for-pleading-ignorance-2523702339712)
+
+[https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+
+[https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/](https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/)
+
+[https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/](https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/)
+
+2026-12-10 An AI-assisted cyberattack hacked into government databases and unemployment claims in 17 states. 
+
+[https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c](https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c)
+
+[https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867](https://www.nbcnews.com/business/business-news/unemployment-insurance-websites-several-states-suspected-cyberattack-rcna613867)
+
+[https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e](https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e)
+
+[https://wisconsinexaminer.com/2026/12/10/hack-leads-wisconsin-to-shut-online-unemployment-claims-portal-shift-to-taking-calls/](https://wisconsinexaminer.com/2026/12/10/hack-leads-wisconsin-to-shut-online-unemployment-claims-portal-shift-to-taking-calls/)
+

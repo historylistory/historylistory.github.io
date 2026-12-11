@@ -1012,3 +1012,7 @@ Next
 2026-11-06 ICE agents took a Wisconsin State Trooper into custody. 
 
 2026-11-10 ICE “lost” an 8-year-old immigrant child. 
+
+## 2026 December
+
+2026-12-05 Professor Maryam Tahmasebi, a woman who’s been held in Dilley with her son for 8 months, wrote about conditions to Connect on MS Now. 

@@ -456,3 +456,24 @@ SUB WALL [https://www.politico.com/news/2026/08/07/appeals-court-ruling-white-ho
 [https://www.youtube.com/watch?v=JLvAETflbc8&list=WL&index=6](https://www.youtube.com/watch?v=JLvAETflbc8&list=WL&index=6)
 
 [https://www.propublica.org/article/dc-metro-smithsonian-american-history-plan](https://www.propublica.org/article/dc-metro-smithsonian-american-history-plan)
+
+### 2026 December
+
+2026-12-08 It was leaked that the Trump administration planned to use TikTok lawsuit money to pay for Trump’s Triumphal Arch over Arlington. 
+
+[https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch](https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch)
+
+[https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say](https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say)
+
+[https://www.reuters.com/world/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-2026-12-11/](https://www.reuters.com/world/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-2026-12-11/)
+
+2026-12-10 SpaceX won the vote to build a $50BN Colossus 3 data center in Cochise County, AZ despite great opposition, even ignoring the Arizona Attorney General. 
+
+[https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife](https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife)
+
+[https://www.azfamily.com/2026/11/28/spacex-data-center-campus-cochise-county-named-colossus-3/](https://www.azfamily.com/2026/11/28/spacex-data-center-campus-cochise-county-named-colossus-3/)
+
+[https://www.investors.com/news/spacex-tesla-elon-musk-colossus-3-data-center-megapack/](https://www.investors.com/news/spacex-tesla-elon-musk-colossus-3-data-center-megapack/)
+
+[https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center](https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center)
+

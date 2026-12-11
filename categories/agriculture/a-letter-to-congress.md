@@ -115,6 +115,8 @@ Congress must restore agricultural and conservation funding, protect independent
 
 2026-02-08 Florida studies show increased glyphosate in bread products, and Florida first lady Casey DeSantis said the Healthy Florida First initiative found triple-digit levels. 
 
+2026-02-17 Data showed that US agriculture lost 15000 farms in 2025. 
+
 ## 2026 March
 
 2026-03-08 Billion-dollar farm subsidies for the top 2% of farmers.
@@ -227,3 +229,5 @@ Congress must restore agricultural and conservation funding, protect independent
 ## 2026 November
 
 2026-11-13 Alabama and Louisiana requested a partial waiver for renewable fuel blending obligations in 2027. 
+
+

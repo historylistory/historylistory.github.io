@@ -392,3 +392,9 @@ FROM AUGUST 2025 [https://oecd.ai/en/incidents/2025-08-15-f635](https://oecd.ai/
 [https://www.c-span.org/classroom/document/?27187](https://www.c-span.org/classroom/document/?27187)
 
 [https://www.npr.org/2026/11/17/nx-s1-6042450/paris-hilton-returns-to-capitol-hill-to-push-for-defiance-act-passage](https://www.npr.org/2026/11/17/nx-s1-6042450/paris-hilton-returns-to-capitol-hill-to-push-for-defiance-act-passage)
+
+2026-11-26 the UK’s Department for Work and Pensions was hacked by an AI-enabled cyberattack. 
+
+[https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986](https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986)
+
+[https://www.bbc.com/news/articles/cmlyeqd14d7qo](https://www.bbc.com/news/articles/cmlyeqd14d7qo)

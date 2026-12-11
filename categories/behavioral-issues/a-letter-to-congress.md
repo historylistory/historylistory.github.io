@@ -775,6 +775,8 @@ doing your job ‘ then what are you gonna do when Al Qaeda shows up at the airp
 
 ## 2026 November
 
+2026-11-04 GOP candidate Anthony Constantino went unhinged, calling everyone an asshole during a press conference. 
+
 2026-11-05 Trump signed a proclamation making the Oval Office in its current condition a “historical landmark” so nobody can remove his tacky gold inlay décor. 
 
 2026-11-05 Unsealed court documents revealed the Trump administration had been deporting people back to war-torn Iran where they would face certain death. 
@@ -788,3 +790,5 @@ doing your job ‘ then what are you gonna do when Al Qaeda shows up at the airp
 2026-11-19 There was another botched execution in Huntsville Texas in which the victim spent hours writhing in pain.
 
 2026-11-22 In an effort to create affordable healthcare for Americans, El-Sayed proposed “TrumpCare”, offering to give Trump credit for Medicare for all. El-Sayed appealed to Trump’s ego with both the naming of the proposal, and a gold card for carriers. After this, Trump reposted the proposal on social media and said he’d like to work with Democrats on this. 
+
+2026-11-27 GOP candidate Anthony Constantino released an AI-generated music video featuring a tuxedo-wearing frog singing “I’m not gay” repeatedly over photos of him and political graphics. 

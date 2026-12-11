@@ -109,3 +109,13 @@ This list is wildly incomplete as most of these items are found under section bu
 
 [https://www.nbcnews.com/politics/trump-administration/white-house-report-brands-smithsonian-leadership-radical-activists-can-rcna353090](https://www.nbcnews.com/politics/trump-administration/white-house-report-brands-smithsonian-leadership-radical-activists-can-rcna353090)
 
+### 2026 December
+
+2026-12-08 The EEOC stopped tracking diversity data, saying it discriminates against white men.
+
+[https://www.usatoday.com/story/money/2026/12/08/trump-administration-halts-diversity-data-collection/91583942007/](https://www.usatoday.com/story/money/2026/12/08/trump-administration-halts-diversity-data-collection/91583942007/)
+
+[https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment)
+
+[https://www.fisherphillips.com/en/insights/insights/eeoc-ends-workforce-race-and-sex-reporting](https://www.fisherphillips.com/en/insights/insights/eeoc-ends-workforce-race-and-sex-reporting)
+

@@ -1300,3 +1300,9 @@ Taken together, these issues paint a troubling picture of a country where concen
 2026-11-11 The Trump administration proposed changes to further remove SNAP benefits and further toughen restrictions.  
 
 2026-11-13 Alabama and Louisiana requested a partial waiver for renewable fuel blending obligations in 2027. 
+
+2026-11-30 Cincinnati Public Schools started implementing “safe sleep” lots for families living in their cars due to rising costs, while Secretary of Education Linda McMahon evaded questions about rising education costs. 
+
+## 2026 December
+
+2026-12-11 The US Labor Department finalized a law allowing 401ks to include private equity and bitcoin. 

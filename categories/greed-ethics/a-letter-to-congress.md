@@ -456,3 +456,7 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 ## 2026 November
 
 2026-11-03 In desperation ahead of midterms Trump announced he would end military aid to Israel. 
+
+## 2026 December
+
+2026-12-08 It was leaked that the Trump administration planned to use TikTok lawsuit money to pay for Trump’s Triumphal Arch over Arlington. 

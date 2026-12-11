@@ -203,3 +203,9 @@ JULY 2026 [https://www.rutgers.edu/news/researchers-find-small-increased-risk-su
 
 [https://www.cnbc.com/2026/10/29/trump-methane-rollback-oil-prices-epa.html](https://www.cnbc.com/2026/10/29/trump-methane-rollback-oil-prices-epa.html)
 
+### 2026 November
+
+2026-12-01 More cases were reported of GLP-1 drugs causing vision loss. 
+
+[https://www.youtube.com/watch?v=F3VmTDHr8H8&list=WL&index=9](https://www.youtube.com/watch?v=F3VmTDHr8H8&list=WL&index=9)
+

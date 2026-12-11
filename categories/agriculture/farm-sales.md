@@ -51,6 +51,14 @@ permalink: /categories/agriculture/farm-sales/
 
 [https://nebraskaexaminer.com/briefs/agencies-groups-reach-out-to-tyson-workers-as-lexington-beef-plant-closure-nears/](https://nebraskaexaminer.com/briefs/agencies-groups-reach-out-to-tyson-workers-as-lexington-beef-plant-closure-nears/)
 
+### 2026 February
+
+2026-02-17 Data showed that US agriculture lost 15000 farms in 2025. 
+
+[https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634](https://www.agriculture.com/partners-number-of-u-s-farms-shrank-by-15-000-in-2025-11907634)
+
+[https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms](https://www.dtnpf.com/agriculture/web/ag/news/business-inputs/article/2026/02/17/us-agriculture-loses-15-000-farms)
+
 ### 2026 March
 
 2026-03-10 The war in Iran affected global fertilizer trade and global helium supplies.
@@ -127,3 +135,6 @@ INTERVIEW ON CBS TEXAS: [https://www.youtube.com/watch?v=UsM5J0lsNaU&list=WL&ind
 [https://www.youtube.com/watch?v=8l55aODZG-8&list=WL&index=1&t=17s](https://www.youtube.com/watch?v=8l55aODZG-8&list=WL&index=1&t=17s)
 
 [https://www.wkyt.com/2026/08/24/kentucky-cattle-farmers-react-trumps-beef-import-plan/](https://www.wkyt.com/2026/08/24/kentucky-cattle-farmers-react-trumps-beef-import-plan/)
+
+
+
