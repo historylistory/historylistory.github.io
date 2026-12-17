@@ -1,9 +1,9 @@
 ---
 layout: subcategory
-title: Shadow Government
+title: Tech Government
 category_slug: red-flags
-subcategory_slug: shadow-government
-permalink: /categories/foreign-affairs-isolation/shadow-government/
+subcategory_slug: tech-government
+permalink: /categories/foreign-affairs-isolation/tech-government/
 ---
 
 ### 2025 October
