@@ -6,6 +6,16 @@ subcategory_slug: ai-impacts
 permalink: /categories/climate-change/ai-impacts/
 ---
 
+### 2025 January
+
+2025-01-23 Trump signed an executive order “Removing Barriers to American Leadership in Artificial Intelligence” right after he announced a $500BN private sector AI infrastructure project with OpenAI, Oracle, Softbank, and Softbank Energy. 
+
+[https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/](https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/)
+
+[https://www.bbc.com/news/articles/cy4m84d2xz2o](https://www.bbc.com/news/articles/cy4m84d2xz2o)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 ### 2025 July
 
 2025-07-25 Data centers and resource extraction increasingly threaten Indigenous lands and sovereignty.

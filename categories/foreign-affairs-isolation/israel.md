@@ -62,6 +62,15 @@ Please visit either the "Children" section or "War Crimes" subsection for detail
 
 ### 2024
 
+2024-01-12 Thiel’s Palatir, Israel Agree Strategic Partnership for Battle Tech. 
+
+[https://www.bloomberg.com/news/articles/2024-01-12/palantir-israel-agree-to-strategic-partnership-for-battle-tech](https://www.bloomberg.com/news/articles/2024-01-12/palantir-israel-agree-to-strategic-partnership-for-battle-tech)
+
+[https://www.palantir.com/assets/xrfr7uokpv1b/3MuEeA8MLbLDAyxixTsiIe/9e4a11a7fb058554a8a1e3cd83e31c09/C134184_finaleprint.pdf](https://www.palantir.com/assets/xrfr7uokpv1b/3MuEeA8MLbLDAyxixTsiIe/9e4a11a7fb058554a8a1e3cd83e31c09/C134184_finaleprint.pdf)
+
+TIMESTAMP 9:00 [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 2024-10-07 Pro Israel groups like **Canary Mission** peddled conspiracies on social media that Columbia University student and pro-Palestinian activist Mahmoud Khalil helped plan Hamas attacks. White House press secretary Karoline Leavitt also alleged Khalil distributed fliers with a Hamas logo. On March 8 2025 the Trump administration arrested him and shipped him to Louisiana.
 
 [https://www.npr.org/2025/04/10/nx-s1-5356481/mahmoud-khalil-dhs-evidence-detained-palestinian-protests-columbia-antisemitism](https://www.npr.org/2025/04/10/nx-s1-5356481/mahmoud-khalil-dhs-evidence-detained-palestinian-protests-columbia-antisemitism)
@@ -339,6 +348,17 @@ April 2025: [https://www.cair.com/press_releases/cair-calls-israeli-military-bur
 
 [https://www.democracynow.org/2026/6/16/headlines/israels_netanyahu_says_he_wont_withdraw_from_lebanon_defying_terms_of_us_deal_with_iran](https://www.democracynow.org/2026/6/16/headlines/israels_netanyahu_says_he_wont_withdraw_from_lebanon_defying_terms_of_us_deal_with_iran)
 
+
+2026-06-22 NVIDIA partnered with the National Nuclear Security Administration. Components are connected via engineering from the Israel-based NVIDIA-owned Mellanox and NVLink (developed in Israel). 
+
+[https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/](https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/)
+
+[https://www.nvidia.com/en-us/solutions/ai/agent-safety](https://www.nvidia.com/en-us/solutions/ai/agent-safety)
+
+[https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins](https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 2026-06-23 United Auto Workers voted to divest from Israel Bonds and issued a statement, “This is going to send a message to – not just the billionaire class – but to politicians and any single person who is not afraid to stand up to genocide, to Netanyahu, to the United States government, and will put the UAW again on the map for standing up for international solidarity”. 
 
 [https://www.detroitnews.com/story/business/autos/2026/06/18/uaw-israel-bond-divest-gaza-uawd-constitutional-convention/90610929007/](https://www.detroitnews.com/story/business/autos/2026/06/18/uaw-israel-bond-divest-gaza-uawd-constitutional-convention/90610929007/)
@@ -493,6 +513,13 @@ HERE IS THE PDF, Start on page 40 (or 42) Section 224 [https://armedservices.hou
 
 [https://www.theguardian.com/world/2026/jul/23/israel-security-minister-itamar-ben-gvir-jewish-extremists-storm-al-aqsa-mosque-compound-jerusalem](https://www.theguardian.com/world/2026/jul/23/israel-security-minister-itamar-ben-gvir-jewish-extremists-storm-al-aqsa-mosque-compound-jerusalem)
 
+2026-07-27 NVIDIA sent GPUs to Highrise AI helmed by a former IDF AI R&D officer. 
+
+[https://www.highrise.ai/news/highrise-ai-names-mark-mendelman-as-cto-bringing-former-idf-ai-and-r-d-leadership-to-drive-innovation](https://www.highrise.ai/news/highrise-ai-names-mark-mendelman-as-cto-bringing-former-idf-ai-and-r-d-leadership-to-drive-innovation)
+
+[https://www.prnewswire.com/news-releases/highrise-ai-introduces-new-chief-technology-officer-former-head-of-ai-and-rd-for-the-idf-sigma-branch-mark-mendelman-302518050.html](https://www.prnewswire.com/news-releases/highrise-ai-introduces-new-chief-technology-officer-former-head-of-ai-and-rd-for-the-idf-sigma-branch-mark-mendelman-302518050.html)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 2026-07-28 Trump hosted Netanyahu at the White House.
 
@@ -835,6 +862,24 @@ TIMESTAMP 7:48 [https://www.youtube.com/watch?v=eAH1glXJFG4&list=WL&index=1&t=50
 [https://www.theguardian.com/us-news/2026/nov/03/donald-trump-usa-end-military-aid-to-israel-end-year-midterms](https://www.theguardian.com/us-news/2026/nov/03/donald-trump-usa-end-military-aid-to-israel-end-year-midterms)
 
 [https://www.reuters.com/world/middle-east/trump-says-us-will-stop-paying-israel-after-year-end-2026-11-03/](https://www.reuters.com/world/middle-east/trump-says-us-will-stop-paying-israel-after-year-end-2026-11-03/)
+
+2026-11-23 Netanyahu praised the return of NVIDIA’s Jensen Huang. 
+
+[https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/](https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+2026-11-30 NVIDIA announced the sale of 200,000 GPUs to Israel for a Peter Thiel-backed Crusoe data center alongside Israel’s Nebius data centers.
+
+[https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html](https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html)
+
+[https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/](https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/)
+
+[https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html](https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html)
+
+[https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/](https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 ### 2026 December
 

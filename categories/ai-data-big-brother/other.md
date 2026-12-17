@@ -89,6 +89,8 @@ permalink: /categories/ai-data-big-brother-doge/other/
 
 [https://www.reuters.com/business/allbirds-shares-jump-over-400-plans-pivot-ai-sneakers-2026-04-15/](https://www.reuters.com/business/allbirds-shares-jump-over-400-plans-pivot-ai-sneakers-2026-04-15/)
 
+2025-04-22 OpenAI CEO Sam Altman stepped down from nuclear startup Oklo, giving the company more flexibility to partner with OpenAI. 
+
 2026-04-27 Elon Musk sued Sam Altman over OpenAI.
 
 [https://www.npr.org/2026/04/27/nx-s1-5795661/trial-openai-elon-musk-sam-altman](https://www.npr.org/2026/04/27/nx-s1-5795661/trial-openai-elon-musk-sam-altman)
@@ -182,6 +184,13 @@ APPLE & ALIBABA, AUGUST [https://www.reuters.com/business/retail-consumer/apple-
 
 ### 2026 November
 
+2026-11-23 Netanyahu praised the return of NVIDIA’s Jensen Huang. 
+
+[https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/](https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 2026-11-25 Elon Musk received FCC approval to inundate the atmosphere with one million of his satellites. 
 
 [https://www.youtube.com/watch?v=BFPeao9EmCk&list=WL&index=4](https://www.youtube.com/watch?v=BFPeao9EmCk&list=WL&index=4)
@@ -195,3 +204,14 @@ APPLE & ALIBABA, AUGUST [https://www.reuters.com/business/retail-consumer/apple-
 [https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/](https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/)
 
 
+2026-11-30 NVIDIA announced the sale of 200,000 GPUs to Israel for a Peter Thiel-backed Crusoe data center alongside Israel’s Nebius data centers.
+
+[https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html](https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html)
+
+[https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/](https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/)
+
+[https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html](https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html)
+
+[https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/](https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)

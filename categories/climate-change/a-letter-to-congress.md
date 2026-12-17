@@ -126,6 +126,8 @@ Americans deserve clean air, safe water, protected public lands, and a governmen
 
 2025-01-20 Trump rescinded Executive Order 14082 Implementation of the Energy and Infrastructure Provisions of the Inflation Reduction Act of 2022.
 
+2025-01-23 Trump signed an executive order “Removing Barriers to American Leadership in Artificial Intelligence” right after he announced a $500BN private sector AI infrastructure project with OpenAI, Oracle, Softbank, and Softbank Energy. 
+
 
 ## 2025 February
 

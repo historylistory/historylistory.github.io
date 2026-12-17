@@ -316,6 +316,8 @@ These issues strike at the heart of government accountability, the rule of law, 
 
 2025-06-02 Iraqi war vet Hagan Scotten resigned rather than follow an order from Bondi to drop corruption charges against Mayor Eric Adams. He wrote, “If no lawyer within earshot of the President is willing to give him that advice, then I expect you will eventually find someone who is enough of a fool, or enough of a coward, to file your motion. But it was never going to be me”.
 
+2025-06-04 Peter Thiel was backed by Epstein. 
+
 2025-06-18 Trump called attention to the Epstein files a "Democrat hoax" and evaded related questions.
 
 ## 2025 July 

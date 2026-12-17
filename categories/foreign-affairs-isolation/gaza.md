@@ -566,6 +566,16 @@ April 2025: [https://www.cair.com/press_releases/cair-calls-israeli-military-bur
 [https://www.cnn.com/2026/06/15/uk/ban-palestine-action-uk-appeal-ruling-intl](https://www.cnn.com/2026/06/15/uk/ban-palestine-action-uk-appeal-ruling-intl)
 
 
+2026-06-22 NVIDIA partnered with the National Nuclear Security Administration. Components are connected via engineering from the Israel-based NVIDIA-owned Mellanox and NVLink (developed in Israel). 
+
+[https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/](https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/)
+
+[https://www.nvidia.com/en-us/solutions/ai/agent-safety](https://www.nvidia.com/en-us/solutions/ai/agent-safety)
+
+[https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins](https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 2026-06-28 Trump’s so-called “Board of Peace” announced a sweeping grant of legal immunity against itself. They also announced the rights to obtain public property in Gaza, “free of charge”.
 
 [https://www.theguardian.com/law/2026/jun/27/board-of-peace-legal-immunity-un](https://www.theguardian.com/law/2026/jun/27/board-of-peace-legal-immunity-un)
@@ -895,6 +905,14 @@ TIMESTAMP 7:48 [https://www.youtube.com/watch?v=eAH1glXJFG4&list=WL&index=1&t=50
 [https://stereogum.com/2515552/turnstiles-washington-monument-show-was-a-sight-to-behold/reviews/concert-review](https://stereogum.com/2515552/turnstiles-washington-monument-show-was-a-sight-to-behold/reviews/concert-review)
 
 [https://www.pastemagazine.com/music/turnstile/turnstile-raises-over-200k-for-palestine-sudan-and-lebanon-with-washington-monument-show](https://www.pastemagazine.com/music/turnstile/turnstile-raises-over-200k-for-palestine-sudan-and-lebanon-with-washington-monument-show)
+
+### 2026 November
+
+2026-11-23 Netanyahu praised the return of NVIDIA’s Jensen Huang. 
+
+[https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/](https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 ### 2026 December
 

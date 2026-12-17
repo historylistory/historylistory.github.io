@@ -138,7 +138,7 @@ Technology should serve the public—not become a tool for political retaliation
 
 2025-01-21 Trump announced the $500B private-sector AI infrastructure investment through Stargate.
 
-2025-01-23 Trump signed the executive order “Removing Barriers to American Leadership in Artificial Intelligence.”
+2025-01-23 Trump signed an executive order “Removing Barriers to American Leadership in Artificial Intelligence” right after he announced a $500BN private sector AI infrastructure project with OpenAI, Oracle, Softbank, and Softbank Energy. 
 
 2025-01-25 Trump handed four big tech giants massive tax breaks. 
 
@@ -160,6 +160,8 @@ Technology should serve the public—not become a tool for political retaliation
 
 2025-04-12 Apple received retroactive exemptions from certain Chinese tariffs on smartphones.
 
+2025-04-22 OpenAI CEO Sam Altman stepped down from nuclear startup Oklo, giving the company more flexibility to partner with OpenAI. 
+
 2025-04-23 Trump signed an executive order encouraging greater AI use in schools.
 
 ## 2025 May
@@ -175,6 +177,8 @@ Technology should serve the public—not become a tool for political retaliation
 2025-06-02 Curtis Yarvin promoted authoritarian “CEO-style” government systems and RAGE (“Retire All Government Employees”). JD Vance praised Yarvin’s ideas in a 2021 interview. JD Vance was interviewed in 2021 on Jack Murphy Live, and stated, “There’s this guy Curtis Yarvin who’s written about some of these things…I think that what Trump should do, like, if I was giving him one piece of advice, fire every single mid-level bureaucrat, every civil servant in the administrative state, replace them with our people. And when the courts – because you will get taken to court – and when the courts stop you, stand before the country like Andrew Jackson did and say ‘The chief justice has made his ruling, now let him enforce it’”.
 
 2025-06-03 Marjorie Taylor Greene urged the Senate to eliminate an AI provision banning state AI regulations.
+
+2025-06-04 Peter Thiel was backed by Epstein. 
 
 2025-06-10 An MIT essay study suggested students using ChatGPT experienced “cognitive debt.”
 
@@ -402,6 +406,9 @@ Technology should serve the public—not become a tool for political retaliation
 
 2026-06-18 OpenAI hacked into an Australian Medicare Statistics Reporting Service portal. 
 
+
+2026-06-22 NVIDIA partnered with the National Nuclear Security Administration. Components are connected via engineering from the Israel-based NVIDIA-owned Mellanox and NVLink (developed in Israel). 
+
 2026-06-29 Elon Musk chastised MacKenzie Scott for donating $26 billion of her fortune, claiming generosity makes the world a worse place. 
 
 2026-06-30 SCOTUS ruled that geofence warrants are subject to Fourth Amendment protections. Justice Elena Kagan wrote, “An individual has a reasonable expectation of privacy in records about his cell phone’s location, and police intrude on that constitutionally protected interest when they demand the information”. 
@@ -468,6 +475,8 @@ Technology should serve the public—not become a tool for political retaliation
 
 2026-07-27 Anthropic became the third AI company whose chatbot conversations with users became accessible in Google search results in 2025. In 2026 the problem continued with Claude. 
 
+2026-07-27 NVIDIA sent GPUs to Highrise AI helmed by a former IDF AI R&D officer. 
+
 2026-07-30 Trump’s former campaign manager Brad Parscale is working with Israel to help adjust how AI chatbots talk about Gaza in a $45M project. 
 
 
@@ -477,6 +486,8 @@ Technology should serve the public—not become a tool for political retaliation
 2026-08-02 Reports found that China’s DeepSeek flagship Ai model is far less expensive to run than American models by about 10-to-35 times. 
 
 2026-08-03 ICE is weaponizing social media to target critics. 
+
+2026-08-03 OpenAI CEO Sam Altman received mentorship and millions of dollars from Epstein-backed Peter Thiel. Sam Altman also served on a board of Singapore-based acquisition companies sponsored by Thiel Capital. 
 
 2026-08-14 The Trump administration allegedly carried out a surveillance program specifically targeting left-leaning groups in Minnesota as well as financial records.  This included labor unions such as Communications Workers of America, the SEIU, Sunrise Movement climate activists, and the AFL-CIO.  This stems from the White House NSPM-7 mandate. 
 
@@ -543,6 +554,7 @@ Technology should serve the public—not become a tool for political retaliation
 
 ## 2026 November
 
+
 2026-11-10 The Senate advanced a bill to speed up permit review for infrastructure projects, like data centers.
 
 
@@ -577,6 +589,8 @@ Technology should serve the public—not become a tool for political retaliation
 2026-11-20 The Cyber Security Chief stepped down amidst all the outages and hacks.
 
 
+2026-11-23 Netanyahu praised the return of NVIDIA’s Jensen Huang. 
+
 
 
 2026-11-24 The CIA was hacked. 
@@ -590,9 +604,13 @@ Technology should serve the public—not become a tool for political retaliation
 
 2026-11-27 The United States Air Force Cloud one was hacked. 
 
+2026-11-30 NVIDIA announced the sale of 200,000 GPUs to Israel for a Peter Thiel-backed Crusoe data center alongside Israel’s Nebius data centers.
+
 ## 2026 December
 
 2026-12-03 Jensen Huang repeatedly claimed ignorance during testimony over how Nvidia was ran, basic knowledge of his computer chips, and even awareness of his own security clearance. 
+
+2026-12-08 NVIDIA’s Jensen Huang was linked to Singapore smuggling entity Megaspeed. 
 
 2026-12-10 An AI-assisted cyberattack hacked into government databases and unemployment claims in 17 states. 
 

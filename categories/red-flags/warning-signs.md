@@ -270,7 +270,24 @@ PAY WALL [https://www.independent.ie/comment/letters/letters-as-an-irish-america
 
 [https://abcnews.com/US/face-lawsuit-targets-plan-put-trumps-image-popular/story?id=128292660](https://abcnews.com/US/face-lawsuit-targets-plan-put-trumps-image-popular/story?id=128292660)
 
+2025-12-18 Trump Media and Technology Group announced its merger with nuclear fusion startup TAE Technologies. 
+
+[https://tae.com/trump-media-and-technology-group-to-merge-with-tae-technologies/](https://tae.com/trump-media-and-technology-group-to-merge-with-tae-technologies/)
+
+[https://www.reddit.com/r/CryptoCurrency/comments/1yjv3v2/trump_media_bet_the_house_on_bitcoin_just_before/](https://www.reddit.com/r/CryptoCurrency/comments/1yjv3v2/trump_media_bet_the_house_on_bitcoin_just_before/)
+
+[https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/](https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 ### 2026 January
+
+2026-01-06 Peter Thiel is indirectly the beneficiary of some $2.7BN from the US government focusing on uranium enrichment through his nuclear startup.
+
+[https://www.nucnet.org/news/us-nuclear-fuel-makers-get-usd2-7-billion-as-washington-bids-to-ends-reliance-on-russia-1-2-2026](https://www.nucnet.org/news/us-nuclear-fuel-makers-get-usd2-7-billion-as-washington-bids-to-ends-reliance-on-russia-1-2-2026)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 
 2026-01-14 The Dutch say Trump is more dangerous than Adolf Hitler. 
 

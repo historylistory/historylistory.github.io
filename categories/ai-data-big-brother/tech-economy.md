@@ -133,6 +133,15 @@ PAY WALL [https://www.washingtonpost.com/technology/2025/04/01/rural-broadband-s
 
 [https://www.usatoday.com/story/money/2025/04/12/apple-iphone-trump-tariff-exemption/83059143007/](https://www.usatoday.com/story/money/2025/04/12/apple-iphone-trump-tariff-exemption/83059143007/)
 
+2025-04-22 OpenAI CEO Sam Altman stepped down from nuclear startup Oklo, giving the company more flexibility to partner with OpenAI. 
+
+[https://www.reuters.com/business/energy/sam-altman-stepping-down-oklo-chairman-cnbc-reports-2025-04-22/](https://www.reuters.com/business/energy/sam-altman-stepping-down-oklo-chairman-cnbc-reports-2025-04-22/)
+
+[https://www.cnbc.com/2025/04/22/sam-altman-steps-down-as-oklo-chair-freeing-nuclear-company-up-to-work-with-more-ai-companies.html](https://www.cnbc.com/2025/04/22/sam-altman-steps-down-as-oklo-chair-freeing-nuclear-company-up-to-work-with-more-ai-companies.html)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 ### 2025 August
 
 2025-08-06 Apple announced a $600B U.S. investment over 4 years. 
@@ -250,6 +259,17 @@ PAY WALL [https://www.washingtonpost.com/technology/2025/04/01/rural-broadband-s
 
 [https://www.complex.com/pop-culture/a/bernadette-giacomazzo/ps5-owners-hit-price-increase](https://www.complex.com/pop-culture/a/bernadette-giacomazzo/ps5-owners-hit-price-increase)
 
+
+2026-06-22 NVIDIA partnered with the National Nuclear Security Administration. Components are connected via engineering from the Israel-based NVIDIA-owned Mellanox and NVLink (developed in Israel). 
+
+[https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/](https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/)
+
+[https://www.nvidia.com/en-us/solutions/ai/agent-safety](https://www.nvidia.com/en-us/solutions/ai/agent-safety)
+
+[https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins](https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 ### 2026 July
 
 2026-07-06 Microsoft cut 4800 more jobs, citing a loss of 64 cents for every dollar the company invested. 
@@ -343,6 +363,24 @@ TIMESTAMP 11:05 [https://www.youtube.com/watch?v=YThcfluu8f8&list=WL&index=5](ht
 
 [https://wccftech.com/nvidia-rtx-5060-spikes-75-overnight-in-china-as-memory-kit-hike-ripples-across-the-entire-gpu-market/](https://wccftech.com/nvidia-rtx-5060-spikes-75-overnight-in-china-as-memory-kit-hike-ripples-across-the-entire-gpu-market/)
 
+2026-07-27 NVIDIA sent GPUs to Highrise AI helmed by a former IDF AI R&D officer. 
+
+[https://www.highrise.ai/news/highrise-ai-names-mark-mendelman-as-cto-bringing-former-idf-ai-and-r-d-leadership-to-drive-innovation](https://www.highrise.ai/news/highrise-ai-names-mark-mendelman-as-cto-bringing-former-idf-ai-and-r-d-leadership-to-drive-innovation)
+
+[https://www.prnewswire.com/news-releases/highrise-ai-introduces-new-chief-technology-officer-former-head-of-ai-and-rd-for-the-idf-sigma-branch-mark-mendelman-302518050.html](https://www.prnewswire.com/news-releases/highrise-ai-introduces-new-chief-technology-officer-former-head-of-ai-and-rd-for-the-idf-sigma-branch-mark-mendelman-302518050.html)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+### 2026 August
+
+2026-08-03 OpenAI CEO Sam Altman received mentorship and millions of dollars from Epstein-backed Peter Thiel. Sam Altman also served on a board of Singapore-based acquisition companies sponsored by Thiel Capital. 
+
+[https://fortune.com/2026/08/03/openai-ceo-sam-altman-investment-advice-from-peter-thiel-paul-graham-built-billionaire-wealth-no-equity/](https://fortune.com/2026/08/03/openai-ceo-sam-altman-investment-advice-from-peter-thiel-paul-graham-built-billionaire-wealth-no-equity/)
+
+[https://finance.yahoo.com/small-business/articles/sam-altman-reveals-investing-advice-150811407.html](https://finance.yahoo.com/small-business/articles/sam-altman-reveals-investing-advice-150811407.html)
+
+TIMESTAMP 2:40 [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 ### 2026 October
 
 2026-10-26 The Pentagon has allowed SpaceX access to their most sensitive and confidential satellite data. This follows Elon Musk’s altering of Starlink connections for political agendas in the Ukraine and matches his goal to privatize space travel. 
@@ -385,6 +423,12 @@ TIMESTAMP 11:05 [https://www.youtube.com/watch?v=YThcfluu8f8&list=WL&index=5](ht
 
 [https://www.theguardian.com/technology/2026/nov/16/elon-musk-tech-execs-open-letter-jensen-huang-return-nvidia-ceo](https://www.theguardian.com/technology/2026/nov/16/elon-musk-tech-execs-open-letter-jensen-huang-return-nvidia-ceo)
 
+2026-11-23 Netanyahu praised the return of NVIDIA’s Jensen Huang. 
+
+[https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/](https://www.timesofisrael.com/liveblog_entry/netanyahu-huangs-return-to-nvidia-is-good-news/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 2026-11-25 Elon Musk received FCC approval to inundate the atmosphere with one million of his satellites. 
 
 [https://www.youtube.com/watch?v=BFPeao9EmCk&list=WL&index=4](https://www.youtube.com/watch?v=BFPeao9EmCk&list=WL&index=4)
@@ -396,6 +440,18 @@ TIMESTAMP 11:05 [https://www.youtube.com/watch?v=YThcfluu8f8&list=WL&index=5](ht
 [https://www.iflscience.com/fcc-approves-musks-plan-for-a-million-satellites-as-experts-warn-of-environmental-disaster-and-the-end-of-the-night-sky-85292](https://www.iflscience.com/fcc-approves-musks-plan-for-a-million-satellites-as-experts-warn-of-environmental-disaster-and-the-end-of-the-night-sky-85292)
 
 [https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/](https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/)
+
+2026-11-30 NVIDIA announced the sale of 200,000 GPUs to Israel for a Peter Thiel-backed Crusoe data center alongside Israel’s Nebius data centers.
+
+[https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html](https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html)
+
+[https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/](https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/)
+
+[https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html](https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html)
+
+[https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/](https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 ### 2026 December
 
@@ -411,3 +467,10 @@ TIMESTAMP 11:05 [https://www.youtube.com/watch?v=YThcfluu8f8&list=WL&index=5](ht
 
 [https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/](https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/)
 
+2026-12-08 NVIDIA’s Jensen Huang was linked to Singapore smuggling entity Megaspeed. 
+
+[https://www.bbc.com/news/articles/cm3wg2131z7yo](https://www.bbc.com/news/articles/cm3wg2131z7yo)
+
+[https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/](https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)

@@ -6,6 +6,27 @@ subcategory_slug: for-profit-war
 permalink: /categories/greed-ethics/for-profit-war/
 ---
 
+### The More You Know
+
+Contractors and price hikes in defense spending:
+[https://www.youtube.com/watch?v=T9IV09cvXx4](https://www.youtube.com/watch?v=T9IV09cvXx4)
+
+Lockheed’s F-35 subcontracts are spread across 307 congressional districts in 45 states, ensuring the fealty of congressmen and senators. 
+
+[https://harpers.org/archive/2019/06/the-pentagon-syndrome/](https://harpers.org/archive/2019/06/the-pentagon-syndrome/)
+
+
+Servicemembers are not allowed to repair their own equipment.
+
+[https://responsiblestatecraft.org/military-repairs/](https://responsiblestatecraft.org/military-repairs/)
+
+
+The Pentagon is actively enlisting Silicon Valley startups and tech giants to build next-generation defense systems. 
+
+[https://www.wsj.com/articles/pentagon-woos-silicon-valley-to-join-ranks-of-arms-makers-38b1d4c0](https://www.wsj.com/articles/pentagon-woos-silicon-valley-to-join-ranks-of-arms-makers-38b1d4c0)
+
+[https://responsiblestatecraft.org/ai-weapons-silicon-valley/](https://responsiblestatecraft.org/ai-weapons-silicon-valley/)
+
 ### 2009 
 
 2009-02-23 “Buy when there’s blood in the streets, even if the blood is your own”. 
@@ -20,6 +41,17 @@ permalink: /categories/greed-ethics/for-profit-war/
 
 PAY WALL [https://www.forbes.com/2009/02/23/contrarian-markets-boeing-personal-finance_investopedia.html](https://www.forbes.com/2009/02/23/contrarian-markets-boeing-personal-finance_investopedia.html)
 
+### 2024 
+
+2024-01-12 Thiel’s Palatir, Israel Agree Strategic Partnership for Battle Tech. 
+
+[https://www.bloomberg.com/news/articles/2024-01-12/palantir-israel-agree-to-strategic-partnership-for-battle-tech](https://www.bloomberg.com/news/articles/2024-01-12/palantir-israel-agree-to-strategic-partnership-for-battle-tech)
+
+[https://www.palantir.com/assets/xrfr7uokpv1b/3MuEeA8MLbLDAyxixTsiIe/9e4a11a7fb058554a8a1e3cd83e31c09/C134184_finaleprint.pdf](https://www.palantir.com/assets/xrfr7uokpv1b/3MuEeA8MLbLDAyxixTsiIe/9e4a11a7fb058554a8a1e3cd83e31c09/C134184_finaleprint.pdf)
+
+TIMESTAMP 9:00 [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 
 ### 2025 
 
@@ -29,7 +61,37 @@ PAY WALL [https://www.forbes.com/2009/02/23/contrarian-markets-boeing-personal-f
 
 {% include youtubePlayer.html id="0_Bwix9IjOE" %}
 
+
+
+2025-11-07 Trump sons back ASPI’s uranium unit QLE. Both Donald Trump Jr. and Eric Trump are advisors and stakeholders.
+
+[https://www.bloomberg.com/news/articles/2025-11-07/trump-sons-back-aspi-s-uranium-unit-qle-in-convertible-note-sale](https://www.bloomberg.com/news/articles/2025-11-07/trump-sons-back-aspi-s-uranium-unit-qle-in-convertible-note-sale)
+
+[https://news.bloomberglaw.com/capital-markets/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale](https://news.bloomberglaw.com/capital-markets/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale)
+
+[https://www.mining.com/web/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale/](https://www.mining.com/web/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
+2025-12-18 Trump Media and Technology Group announced its merger with nuclear fusion startup TAE Technologies. 
+
+[https://tae.com/trump-media-and-technology-group-to-merge-with-tae-technologies/](https://tae.com/trump-media-and-technology-group-to-merge-with-tae-technologies/)
+
+[https://www.reddit.com/r/CryptoCurrency/comments/1yjv3v2/trump_media_bet_the_house_on_bitcoin_just_before/](https://www.reddit.com/r/CryptoCurrency/comments/1yjv3v2/trump_media_bet_the_house_on_bitcoin_just_before/)
+
+[https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/](https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 ### 2026 January
+
+2026-01-06 Peter Thiel is indirectly the beneficiary of some $2.7BN from the US government focusing on uranium enrichment through his nuclear startup.
+
+[https://www.nucnet.org/news/us-nuclear-fuel-makers-get-usd2-7-billion-as-washington-bids-to-ends-reliance-on-russia-1-2-2026](https://www.nucnet.org/news/us-nuclear-fuel-makers-get-usd2-7-billion-as-washington-bids-to-ends-reliance-on-russia-1-2-2026)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 2026-01-28 New York city comptroller Mark Levine encouraged people to reinvest the city’s pension funds in Israeli bonds. In response, protestors stated, “Levine says it’s profitable to invest in the Israeli bonds. He says that they are solid investments with high returns. It’s not surprising that a war economy is profitable. That’s what Israel’s economy is. It’s a war economy. That’s why there is high yields. But buying these bonds only ensures the injustice and the system of occupation continues”. 
 
@@ -95,6 +157,27 @@ PAY WALL [https://www.forbes.com/sites/conormurray/2026/04/15/us-bishops-rebuff-
 
 PAY WALL [https://www.nytimes.com/2026/05/07/business/shell-profit-oil-iran-war.html](https://www.nytimes.com/2026/05/07/business/shell-profit-oil-iran-war.html)
 
+2026-05-13 Trump met with President Xi Jinping in China to discuss trade and arms sales.
+
+[https://apnews.com/article/trump-xi-china-trip-arrival-353c768987542843e2033aa684266879](https://apnews.com/article/trump-xi-china-trip-arrival-353c768987542843e2033aa684266879)
+
+[https://www.pbs.org/newshour/show/whats-at-stake-as-trump-heads-to-china-for-talks-with-xi](https://www.pbs.org/newshour/show/whats-at-stake-as-trump-heads-to-china-for-talks-with-xi)
+
+[https://www.cnn.com/2026/05/13/politics/live-news/trump-china-visit-arrival-ceremony-hnk](https://www.cnn.com/2026/05/13/politics/live-news/trump-china-visit-arrival-ceremony-hnk)
+
+### 2026 June
+
+
+2026-06-22 NVIDIA partnered with the National Nuclear Security Administration. Components are connected via engineering from the Israel-based NVIDIA-owned Mellanox and NVLink (developed in Israel). 
+
+[https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/](https://blogs.nvidia.com/blog/nvidia-vera-cpu-los-alamos-national-laboratory/)
+
+[https://www.nvidia.com/en-us/solutions/ai/agent-safety](https://www.nvidia.com/en-us/solutions/ai/agent-safety)
+
+[https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins](https://www.tomshardware.com/tech-industry/supercomputers/nvidia-unveils-vera-rubin-supercomputers-for-los-alamos-national-laboratory-announcement-comes-on-heels-of-amds-recent-supercomputer-wins)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 ### 2026 July
 
 2026-07-14 The Iran war cost reached approximately $100BN. 
@@ -115,6 +198,14 @@ PAY WALL [https://www.nytimes.com/2026/05/07/business/shell-profit-oil-iran-war.
 
 TIMESTAMP 4:45 [https://www.youtube.com/watch?v=XPMmvsc-wEw&list=WL&index=2&t=370s](https://www.youtube.com/watch?v=XPMmvsc-wEw&list=WL&index=2&t=370s)
 
+2026-07-27 NVIDIA sent GPUs to Highrise AI helmed by a former IDF AI R&D officer. 
+
+[https://www.highrise.ai/news/highrise-ai-names-mark-mendelman-as-cto-bringing-former-idf-ai-and-r-d-leadership-to-drive-innovation](https://www.highrise.ai/news/highrise-ai-names-mark-mendelman-as-cto-bringing-former-idf-ai-and-r-d-leadership-to-drive-innovation)
+
+[https://www.prnewswire.com/news-releases/highrise-ai-introduces-new-chief-technology-officer-former-head-of-ai-and-rd-for-the-idf-sigma-branch-mark-mendelman-302518050.html](https://www.prnewswire.com/news-releases/highrise-ai-introduces-new-chief-technology-officer-former-head-of-ai-and-rd-for-the-idf-sigma-branch-mark-mendelman-302518050.html)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 2026-07-30 Oil firms reported the highest quarterly profits in years. 
 
 [https://www.reuters.com/business/energy/chevron-records-highest-quarterly-profit-six-years-beating-analyst-estimates-2026-07-31/](https://www.reuters.com/business/energy/chevron-records-highest-quarterly-profit-six-years-beating-analyst-estimates-2026-07-31/)
@@ -122,6 +213,9 @@ TIMESTAMP 4:45 [https://www.youtube.com/watch?v=XPMmvsc-wEw&list=WL&index=2&t=37
 SUB WALL [https://www.nytimes.com/2026/07/31/business/energy-environment/exxon-chevron-earnings-iran-war.html](https://www.nytimes.com/2026/07/31/business/energy-environment/exxon-chevron-earnings-iran-war.html)
 
 ### 2026 August
+
+
+
 
 2026-08-04 Oil company BP reported making $6B between April and June. 
 
@@ -141,6 +235,13 @@ SUB WALL [https://www.nytimes.com/2026/07/31/business/energy-environment/exxon-c
 
 [https://www.cnn.com/2026/10/01/us/jared-kushner-israel-gaza-investments-invs-vis](https://www.cnn.com/2026/10/01/us/jared-kushner-israel-gaza-investments-invs-vis)
 
+
+2026-10-26 The Pentagon has allowed SpaceX access to their most sensitive and confidential satellite data. This follows Elon Musk’s altering of Starlink connections for political agendas in the Ukraine and matches his goal to privatize space travel. 
+
+[https://www.theguardian.com/science/2026/oct/25/spacex-access-sensitive-tracking-data](https://www.theguardian.com/science/2026/oct/25/spacex-access-sensitive-tracking-data)
+
+[https://www.democracynow.org/2026/10/26/headlines/us_military_grants_spacex_access_to_pentagons_most_secretive_satellite_tracking_data](https://www.democracynow.org/2026/10/26/headlines/us_military_grants_spacex_access_to_pentagons_most_secretive_satellite_tracking_data)
+
 ### 2026 November
 
 2026-11-03 In desperation ahead of midterms Trump announced he would end military aid to Israel. 
@@ -148,3 +249,44 @@ SUB WALL [https://www.nytimes.com/2026/07/31/business/energy-environment/exxon-c
 [https://www.theguardian.com/us-news/2026/nov/03/donald-trump-usa-end-military-aid-to-israel-end-year-midterms](https://www.theguardian.com/us-news/2026/nov/03/donald-trump-usa-end-military-aid-to-israel-end-year-midterms)
 
 [https://www.reuters.com/world/middle-east/trump-says-us-will-stop-paying-israel-after-year-end-2026-11-03/](https://www.reuters.com/world/middle-east/trump-says-us-will-stop-paying-israel-after-year-end-2026-11-03/)
+
+2026-11-30 NVIDIA announced the sale of 200,000 GPUs to Israel for a Peter Thiel-backed Crusoe data center alongside Israel’s Nebius data centers.
+
+[https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html](https://finance.yahoo.com/news/crusoe-closes-600m-series-d-130000969.html)
+
+[https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/](https://www.datacenterdynamics.com/en/news/crusoe-energy-closes-600m-funding-round/)
+
+[https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html](https://finance.yahoo.com/technology/ai/articles/palantir-nebius-partner-deliver-complete-105900700.html)
+
+[https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/](https://www.datacenterdynamics.com/en/news/palantir-selects-nebius-as-sovereign-ai-infrastructure-provider/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+### 2026 December
+
+2026-12-10 Uranium stocks were the strongest seen in decades. 
+
+[https://www.tikr.com/blog/cameco-falls-4-as-uranium-stocks-slide-despite-demand-the-strongest-we-have-seen-in-decades](https://www.tikr.com/blog/cameco-falls-4-as-uranium-stocks-slide-despite-demand-the-strongest-we-have-seen-in-decades)
+
+[https://finance.yahoo.com/markets/stocks/articles/triggered-move-cameco-stock-215455879.html](https://finance.yahoo.com/markets/stocks/articles/triggered-move-cameco-stock-215455879.html)
+
+TIMESTAMP 5:23 [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+2026-12-10 During a closed-door testimony, NVIDIA’s Jensen Huang discussed big tech involvement in counterintelligence and military use. In one part of the testimony Huang was asked, “is it fair to say that the military uses of your products are a little bit of a blind spot for you”, he replied, “Yes”.  However, weeks prior to this testimony he declared publicly the new NVIDIA DSX Superpod for war zones in partnership with Anduril, and later had an open forum with Department of Defense Emil Michael and Palantir’s Chief Infosec officer to discuss AI safety. 
+
+[https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html)
+
+[https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005](https://www.nbcnews.com/politics/congress/lawmakers-not-satisfied-jensen-huangs-answers-closed-door-testimony-rcna614005)
+
+[https://www.bbc.com/news/articles/cmglr31p7w87o](https://www.bbc.com/news/articles/cmglr31p7w87o)
+
+[https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+[https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment](https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment)
+
+[https://www.anduril.com/](https://www.anduril.com/)
+
+[https://www.war.gov/About/Biographies/Biography/Article/4232659/emil-michael/](https://www.war.gov/About/Biographies/Biography/Article/4232659/emil-michael/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+

@@ -28,6 +28,17 @@ permalink: /categories/greed-ethics/for-profit-presidency/
 
 [https://collecttrumpcards.com/](https://collecttrumpcards.com/)
 
+### 2024 January
+
+2025-01-23 Trump signed an executive order “Removing Barriers to American Leadership in Artificial Intelligence” right after he announced a $500BN private sector AI infrastructure project with OpenAI, Oracle, Softbank, and Softbank Energy. 
+
+[https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/](https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/)
+
+[https://www.bbc.com/news/articles/cy4m84d2xz2o](https://www.bbc.com/news/articles/cy4m84d2xz2o)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 ### 2024 February
 
 2024-02-17 Trump launched his own Trump Sneakers
@@ -87,6 +98,17 @@ permalink: /categories/greed-ethics/for-profit-presidency/
 
 [https://truthsocial.com/@realDonaldTrump/posts/114774905224497775](https://truthsocial.com/@realDonaldTrump/posts/114774905224497775)
 
+### 2025 December
+
+2025-12-18 Trump Media and Technology Group announced its merger with nuclear fusion startup TAE Technologies. 
+
+[https://tae.com/trump-media-and-technology-group-to-merge-with-tae-technologies/](https://tae.com/trump-media-and-technology-group-to-merge-with-tae-technologies/)
+
+[https://www.reddit.com/r/CryptoCurrency/comments/1yjv3v2/trump_media_bet_the_house_on_bitcoin_just_before/](https://www.reddit.com/r/CryptoCurrency/comments/1yjv3v2/trump_media_bet_the_house_on_bitcoin_just_before/)
+
+[https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/](https://www.investors.com/news/trump-media-djt-stock-nuclear-fusion-tae-bitcoin-loans/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 ### 2026 March
 

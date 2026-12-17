@@ -125,6 +125,8 @@ Look at these examples and ask yourself whether they represent the principles ou
 
 ## 2024 
 
+2024-01-12 Thiel’s Palatir, Israel Agree Strategic Partnership for Battle Tech. 
+
 2024-03-08 Trump hosted Hungarian Prime Minister Viktor Orbán at Mar-a-Lago and called him “fantastic.”
 
 2024-03-16 Trump said during a campaign rally in Vandalia Ohio, “If I don’t get elected, it’s going to be a blood bath for the whole – that’s going to be the least of it. It’s going to be a blood bath for the country. That’ll be the least of it. But they’re not going to sell those cars”.
@@ -151,6 +153,8 @@ Look at these examples and ask yourself whether they represent the principles ou
 
 2026-01-16 Flock CEO Garrett Langley went on a rant about so-called Antifa and claimed tracking flock cameras is an act of terrorism. 
 
+2025-01-23 Trump signed an executive order “Removing Barriers to American Leadership in Artificial Intelligence” right after he announced a $500BN private sector AI infrastructure project with OpenAI, Oracle, Softbank, and Softbank Energy. 
+
 2025-01-27 Elon Musk attended a far-right rally in Germany.
 
 ## 2025 February 
@@ -166,6 +170,8 @@ Look at these examples and ask yourself whether they represent the principles ou
 2025-04-04 Irish residents say the US is slipping into fascism.
 
 2025-04-14 Trump praised Vladimir Putin numerous times (article).
+
+2025-04-22 OpenAI CEO Sam Altman stepped down from nuclear startup Oklo, giving the company more flexibility to partner with OpenAI. 
 
 ## 2025 May 
 
@@ -226,6 +232,8 @@ Look at these examples and ask yourself whether they represent the principles ou
 
 ## 2025 November
 
+2025-11-07 Trump sons back ASPI’s uranium unit QLE. Both Donald Trump Jr. and Eric Trump are advisors and stakeholders.
+
 2025-11-08 Trump met with Viktor Orbán to discuss exempting Hungary from Russian oil and gas sanctions.
 
 ## 2025 December
@@ -238,7 +246,11 @@ Look at these examples and ask yourself whether they represent the principles ou
 
 2025-12-10 Reuters reported that the Trump administration urged the International Criminal Court to amend the Rome Statute to shield Trump and senior officials from potential war-crimes investigations, while threatening sanctions if the ICC refused.
 
+2025-12-18 Trump Media and Technology Group announced its merger with nuclear fusion startup TAE Technologies. 
+
 ## 2026 January 
+
+2026-01-06 Peter Thiel is indirectly the beneficiary of some $2.7BN from the US government focusing on uranium enrichment through his nuclear startup.
 
 2026-01-14 The Dutch say Trump is more dangerous than Adolf Hitler.
 
@@ -360,6 +372,9 @@ Look at these examples and ask yourself whether they represent the principles ou
 
 2026-06-22 Kenneth Roth posted, “The summary execution of two more in an alleged drug boat brings the number of murders ordered by Trump to more than 210. There will come a day when he faces prosecution for these crimes. 
 
+
+2026-06-22 NVIDIA partnered with the National Nuclear Security Administration. Components are connected via engineering from the Israel-based NVIDIA-owned Mellanox and NVLink (developed in Israel). 
+
 2026-06-23 UN High Commissioner for Human Rights said about atrocities in Sudan, “The imminent offensive against Alade in Sudan risks commission of serious international crimes and deepens the catastrophic impact on an already beleaguered civilian population”. 
 
 2026-06-23 United Auto Workers voted to divest from Israel Bonds and issued a statement, “This is going to send a message to – not just the billionaire class – but to politicians and any single person who is not afraid to stand up to genocide, to Netanyahu, to the United States government, and will put the UAW again on the map for standing up for international solidarity”. 
@@ -394,6 +409,8 @@ Look at these examples and ask yourself whether they represent the principles ou
 
 
 2026-07-27 Newly released footage of Lindsey Graham cheering on the war in Iran, stating, “Look what we’ve done here! I almost cried. I mean, like, how long have we been pushing this?” Someone else said, “Well, I mean you’ve been pushing this for years, right?”. Graham responded, “Right! (laughs) it’s here! I thought it was the toughest one! Well, he’s jacked! It’s the best thing I’ve ever done! He loves…he loves blowing stuff up! So, you know, there are a lot of people inside didn’t want to do it. So, I’ve had my challenges”. 
+
+2026-07-27 NVIDIA sent GPUs to Highrise AI helmed by a former IDF AI R&D officer. 
 
 2026-07-28 After visiting with Netanyahu, Trump told Fox, “I don’t need Bibi to tell me that. Bibi is telling me that because he wants me to stay involved,” in the war in Iran. 
 
@@ -583,8 +600,18 @@ Look at these examples and ask yourself whether they represent the principles ou
 
 2026-11-25 Elon Musk received FCC approval to inundate the atmosphere with one million of his satellites. 
 
+2026-11-25 NVIDIA GPUs were found in Russian drones used in Ukraine. 
+
 2026-11-27 The United States Air Force Cloud one was hacked. 
+
+2026-11-30 NVIDIA announced the sale of 200,000 GPUs to Israel for a Peter Thiel-backed Crusoe data center alongside Israel’s Nebius data centers.
 
 ## 2026 December
 
 2026-12-02 Joe Rogan proclaimed he no longer wants to endorse politicians on his podcast. 
+
+2026-12-08 NVIDIA’s Jensen Huang was linked to Singapore smuggling entity Megaspeed. 
+
+2026-12-10 Uranium stocks were the strongest seen in decades. 
+
+2026-12-10 During a closed-door testimony, NVIDIA’s Jensen Huang discussed big tech involvement in counterintelligence and military use. In one part of the testimony Huang was asked, “is it fair to say that the military uses of your products are a little bit of a blind spot for you”, he replied, “Yes”.  However, weeks prior to this testimony he declared publicly the new NVIDIA DSX Superpod for war zones in partnership with Anduril, and later had an open forum with Department of Defense Emil Michael and Palantir’s Chief Infosec officer to discuss AI safety. 

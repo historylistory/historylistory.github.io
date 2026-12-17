@@ -275,6 +275,14 @@ PAY WALL [https://www.washingtonpost.com/national-security/2026/11/24/hackers-br
 
 [https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/](https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/)
 
+2026-12-08 NVIDIA’s Jensen Huang was linked to Singapore smuggling entity Megaspeed. 
+
+[https://www.bbc.com/news/articles/cm3wg2131z7yo](https://www.bbc.com/news/articles/cm3wg2131z7yo)
+
+[https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/](https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 2026-12-10 An AI-assisted cyberattack hacked into government databases and unemployment claims in 17 states. 
 
 [https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c](https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c)

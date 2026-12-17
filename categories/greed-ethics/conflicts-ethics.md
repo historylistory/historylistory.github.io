@@ -292,6 +292,16 @@ SUB WALL [https://www.nytimes.com/2026/01/15/us/politics/donald-trump-jr-predict
 
 [https://www.dailymail.co.uk/news/fb-14401037/Read-Resignation-Letter-Hagan-Scotten.html](https://www.dailymail.co.uk/news/fb-14401037/Read-Resignation-Letter-Hagan-Scotten.html)
 
+2025-06-04 Peter Thiel was backed by Epstein. 
+
+[https://www.pbs.org/newshour/politics/emails-reveal-epsteins-network-of-the-rich-and-powerful-despite-sex-offender-status](https://www.pbs.org/newshour/politics/emails-reveal-epsteins-network-of-the-rich-and-powerful-despite-sex-offender-status)
+
+From 2023 [https://www.forbes.com/sites/antoniopequenoiv/2023/05/18/peter-thiel-appeared-to-meet-with-jeffrey-epstein-report-says-latest-billionaire-with-epstein-ties/](https://www.forbes.com/sites/antoniopequenoiv/2023/05/18/peter-thiel-appeared-to-meet-with-jeffrey-epstein-report-says-latest-billionaire-with-epstein-ties/)
+
+PAY WALL [https://www.nytimes.com/2025/06/04/business/jeffrey-epstein-peter-thiel-estate.html](https://www.nytimes.com/2025/06/04/business/jeffrey-epstein-peter-thiel-estate.html)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 ### 2025 July
 
 2025-07-11 Pam Bondi fired Justice Department ethics chief Joseph Tirrell. Tirrell had sought to investigate Kash Patel over luxury gifts allegedly received from Conor McGregor which violated the FBI ethics codes.
@@ -417,6 +427,17 @@ SUB WALL [https://www.nytimes.com/2026/01/15/us/politics/donald-trump-jr-predict
 
 [https://www.theguardian.com/us-news/2025/nov/02/fbi-fires-top-official-kash-patel-jet-use](https://www.theguardian.com/us-news/2025/nov/02/fbi-fires-top-official-kash-patel-jet-use)
 
+2025-11-07 Trump sons back ASPI’s uranium unit QLE. Both Donald Trump Jr. and Eric Trump are advisors and stakeholders.
+
+[https://www.bloomberg.com/news/articles/2025-11-07/trump-sons-back-aspi-s-uranium-unit-qle-in-convertible-note-sale](https://www.bloomberg.com/news/articles/2025-11-07/trump-sons-back-aspi-s-uranium-unit-qle-in-convertible-note-sale)
+
+[https://news.bloomberglaw.com/capital-markets/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale](https://news.bloomberglaw.com/capital-markets/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale)
+
+[https://www.mining.com/web/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale/](https://www.mining.com/web/trump-sons-back-aspis-uranium-unit-qle-in-convertible-note-sale/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 2025-11-14 Kristi Noem allegedly funneled $143M of the $220M in taxpayer money to a Virginia media company for her ad campaign. 
 
 [https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group](https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group)
@@ -461,6 +482,13 @@ FRIENDSHIPS: [https://www.jpost.com/american-politics/when-netanyahu-slept-at-th
 BUSINESS INTEREST: [https://www.npr.org/2025/10/23/nx-s1-5582806/jared-kushner-mideast-business-ceasefire](https://www.npr.org/2025/10/23/nx-s1-5582806/jared-kushner-mideast-business-ceasefire)
 
 
+### 2026 January
+
+2026-01-06 Peter Thiel is indirectly the beneficiary of some $2.7BN from the US government focusing on uranium enrichment through his nuclear startup.
+
+[https://www.nucnet.org/news/us-nuclear-fuel-makers-get-usd2-7-billion-as-washington-bids-to-ends-reliance-on-russia-1-2-2026](https://www.nucnet.org/news/us-nuclear-fuel-makers-get-usd2-7-billion-as-washington-bids-to-ends-reliance-on-russia-1-2-2026)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 ### 2026 February
 
@@ -801,6 +829,14 @@ TIMESTAMP 4:45 [https://www.youtube.com/watch?v=XPMmvsc-wEw&list=WL&index=2&t=37
 
 [https://www.cnn.com/2026/08/03/business/capital-one-trump-org-money-laundering](https://www.cnn.com/2026/08/03/business/capital-one-trump-org-money-laundering)
 
+2026-08-03 OpenAI CEO Sam Altman received mentorship and millions of dollars from Epstein-backed Peter Thiel. Sam Altman also served on a board of Singapore-based acquisition companies sponsored by Thiel Capital. 
+
+[https://fortune.com/2026/08/03/openai-ceo-sam-altman-investment-advice-from-peter-thiel-paul-graham-built-billionaire-wealth-no-equity/](https://fortune.com/2026/08/03/openai-ceo-sam-altman-investment-advice-from-peter-thiel-paul-graham-built-billionaire-wealth-no-equity/)
+
+[https://finance.yahoo.com/small-business/articles/sam-altman-reveals-investing-advice-150811407.html](https://finance.yahoo.com/small-business/articles/sam-altman-reveals-investing-advice-150811407.html)
+
+TIMESTAMP 2:40 [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
 2026-08-11 According to a review of financial disclosures Supreme Court Justice Samuel Alito profited up to $2.9M from his fossil fuel interests between 2005 and 2024.  This came as SCOTUS was about to hear a case involving Suncor Energy and Exxon. 
 
 [https://www.theguardian.com/us-news/2026/aug/11/samuel-alito-oil-gas-assets-supreme-court-analysis](https://www.theguardian.com/us-news/2026/aug/11/samuel-alito-oil-gas-assets-supreme-court-analysis)
@@ -891,3 +927,11 @@ THAT CASE AND CLIMATE RISK [https://www.spencerfane.com/insight/climate-change-o
 [https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say](https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say)
 
 [https://www.reuters.com/world/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-2026-12-11/](https://www.reuters.com/world/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-2026-12-11/)
+
+2026-12-08 NVIDIA’s Jensen Huang was linked to Singapore smuggling entity Megaspeed. 
+
+[https://www.bbc.com/news/articles/cm3wg2131z7yo](https://www.bbc.com/news/articles/cm3wg2131z7yo)
+
+[https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/](https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)

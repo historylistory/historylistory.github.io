@@ -386,6 +386,17 @@ IRAN AND RUSSIA [https://www.president.gov.ua/en/news/volodimir-zelenskij-doruch
 
 [https://www.politico.com/news/2026/11/12/us-envoys-witkoff-and-kushner-meet-putin-in-moscow](https://www.politico.com/news/2026/11/12/us-envoys-witkoff-and-kushner-meet-putin-in-moscow)
 
+2026-11-25 NVIDIA GPUs were found in Russian drones used in Ukraine. 
+
+[https://www.snopes.com/news/2026/11/25/russia-ukraine-nvidia-drone/](https://www.snopes.com/news/2026/11/25/russia-ukraine-nvidia-drone/)
+
+December 2026 [https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage](https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage)
+
+August 2026 PAY WALL [https://www.nytimes.com/2026/08/24/world/europe/ukraine-war-nvidia-ai-autonomous-drones.html](https://www.nytimes.com/2026/08/24/world/europe/ukraine-war-nvidia-ai-autonomous-drones.html)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
+
+
 ### 2026 December
 
 2026-12-14 Trump hosted the 2026 G20 summit at his Miami golf course. Trump was caught falling asleep several times during meetings as world leaders collectively urged Russian president Putin to end the war in Ukraine. Trump responded it takes two to tango, yet he banned Ukrainian leader Zelenskyy from attending. 

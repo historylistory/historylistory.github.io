@@ -91,6 +91,15 @@ permalink: /categories/ai-data-big-brother/weird-tech-news/
 [https://www.youtube.com/watch?v=NtRPLCso0Sw](https://www.youtube.com/watch?v=NtRPLCso0Sw)
 
 
+2025-06-04 Peter Thiel was backed by Epstein. 
+
+[https://www.pbs.org/newshour/politics/emails-reveal-epsteins-network-of-the-rich-and-powerful-despite-sex-offender-status](https://www.pbs.org/newshour/politics/emails-reveal-epsteins-network-of-the-rich-and-powerful-despite-sex-offender-status)
+
+From 2023 [https://www.forbes.com/sites/antoniopequenoiv/2023/05/18/peter-thiel-appeared-to-meet-with-jeffrey-epstein-report-says-latest-billionaire-with-epstein-ties/](https://www.forbes.com/sites/antoniopequenoiv/2023/05/18/peter-thiel-appeared-to-meet-with-jeffrey-epstein-report-says-latest-billionaire-with-epstein-ties/)
+
+PAY WALL [https://www.nytimes.com/2025/06/04/business/jeffrey-epstein-peter-thiel-estate.html](https://www.nytimes.com/2025/06/04/business/jeffrey-epstein-peter-thiel-estate.html)
+
+WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s)
 
 ### 2025 October 
 

@@ -134,6 +134,10 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 
 ## 2024 
 
+2024-01-12 Thiel’s Palatir, Israel Agree Strategic Partnership for Battle Tech. 
+
+2025-01-23 Trump signed an executive order “Removing Barriers to American Leadership in Artificial Intelligence” right after he announced a $500BN private sector AI infrastructure project with OpenAI, Oracle, Softbank, and Softbank Energy. 
+
 2024-02-15 During an interview at Harvard University, Trump’s son-in-law Jared Kushner called Gaza’s waterfront property very valuable, stating he believed declaring Palestine as a State would be rewarding terrorism.
 
 2024-02-16 Elena Cardone put up a GoFundMe “Stand With Trump” fundraiser for “unjust judgement”.
@@ -212,6 +216,8 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 
 2025-06-02 Iraqi war vet Hagan Scotten resigned rather than follow an order from Bondi to drop corruption charges against Mayor Eric Adams. He wrote, “If no lawyer within earshot of the President is willing to give him that advice, then I expect you will eventually find someone who is enough of a fool, or enough of a coward, to file your motion. But it was never going to be me”.
 
+2025-06-04 Peter Thiel was backed by Epstein. 
+
 2025-06-16 Eric Trump launched Trump Mobile and offered a pre-order of the phone. When customers later asked in 2026 why they still hadn’t received their phones, customer service representatives told callers it was the government shutdown’s fault.
 
 2025-06-30 Trump launched his own perfume line. 
@@ -268,13 +274,21 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 
 2025-11-03 Kash Patel used a government jet to visit his girlfriend. After the story surfaced, Patel fired FBI veteran Steven Palmer, whose unit oversaw the agency’s aircraft fleet.
 
+2025-11-07 Trump sons back ASPI’s uranium unit QLE. Both Donald Trump Jr. and Eric Trump are advisors and stakeholders.
+
 2025-11-14 Kristi Noem allegedly funneled $143M of the $220M in taxpayer money to a Virginia media company for her ad campaign.
 
 2025-11-18 In litigation over Hawaii’s cruise-ship tourism tax, the DOJ intervened on behalf of cruise lines represented by attorney Brad Bondi (Pam Bondi’s brother).
 
 2025-11-18 The White House hosted Saudi Crown Prince Mohammed bin Salman for talks involving Trump family investments, AI chips, nuclear energy, and the Abraham Accords. The crown prince had previously faced scrutiny over the brutal dismemberment and killing of journalist Jamal Khashoggi. Jared Kushner has business ties with Saudi Arabia, has helped broker the Abraham Accords, and is a close friend with Salman.
 
+## 2025 December
+
+2025-12-18 Trump Media and Technology Group announced its merger with nuclear fusion startup TAE Technologies. 
+
 ## 2026 January 
+
+2026-01-06 Peter Thiel is indirectly the beneficiary of some $2.7BN from the US government focusing on uranium enrichment through his nuclear startup.
 
 2026-01-28 New York city comptroller Mark Levine encouraged people to reinvest the city’s pension funds in Israeli bonds. In response, protestors stated, “Levine says it’s profitable to invest in the Israeli bonds. He says that they are solid investments with high returns. It’s not surprising that a war economy is profitable. That’s what Israel’s economy is. It’s a war economy. That’s why there is high yields. But buying these bonds only ensures the injustice and the system of occupation continues”.
 
@@ -380,6 +394,9 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 
 2026-06-16 An investigation was launched into allegations that Kash Patel created a $1M personal slush fund of taxpayer money to pay off MAGA loyalists.
 
+
+2026-06-22 NVIDIA partnered with the National Nuclear Security Administration. Components are connected via engineering from the Israel-based NVIDIA-owned Mellanox and NVLink (developed in Israel). 
+
 2026-06-28 Trump cut a $1.6B Kazakhstan tungsten mining agreement to enrich his sons. 
 
 
@@ -405,6 +422,8 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 
 2026-07-17 Trump Media pitched a $100,000 monthly fee for access to the fastest feed of the President’s posts. The ethics question is whether this is admission by Trump he is using his position to both manipulate market moves and make a profit. 
 
+2026-07-27 NVIDIA sent GPUs to Highrise AI helmed by a former IDF AI R&D officer. 
+
 2026-07-30 Todd Blanche’s nomination has been postponed as members demanded scaling back on the part of the settlement that exempted Trump and his family from IRS audits. Epstein victims also lobbied against Blanche saying he was very condescending to them during their meeting. 
 
 2026-07-30 Democrats called for an ethics investigation into Max Miller for domestic abuse allegations. 
@@ -418,6 +437,8 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 2026-08-01 Trump’s Truth Social will now offer immediate access to Trump’s posts for paid users only, making this another for-profit-presidency scheme 
 
 2026-08-03 Capital One argued the closure of approximately 385 Trump-related accounts in 2021 was justified because they were all flagged for money laundering. 
+
+2026-08-03 OpenAI CEO Sam Altman received mentorship and millions of dollars from Epstein-backed Peter Thiel. Sam Altman also served on a board of Singapore-based acquisition companies sponsored by Thiel Capital. 
 
 2026-08-04 Oil company BP reported making $6B between April and June. 
 
@@ -460,3 +481,9 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 ## 2026 December
 
 2026-12-08 It was leaked that the Trump administration planned to use TikTok lawsuit money to pay for Trump’s Triumphal Arch over Arlington. 
+
+2026-12-08 NVIDIA’s Jensen Huang was linked to Singapore smuggling entity Megaspeed. 
+
+2026-12-10 Uranium stocks were the strongest seen in decades. 
+
+2026-12-10 During a closed-door testimony, NVIDIA’s Jensen Huang discussed big tech involvement in counterintelligence and military use. In one part of the testimony Huang was asked, “is it fair to say that the military uses of your products are a little bit of a blind spot for you”, he replied, “Yes”.  However, weeks prior to this testimony he declared publicly the new NVIDIA DSX Superpod for war zones in partnership with Anduril, and later had an open forum with Department of Defense Emil Michael and Palantir’s Chief Infosec officer to discuss AI safety. 
