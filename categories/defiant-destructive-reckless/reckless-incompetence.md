@@ -1260,3 +1260,9 @@ PAY WALL [https://www.washingtonpost.com/national-security/2026/11/24/hackers-br
 [https://www.bbc.com/news/articles/c5y4jzjxy7wko](https://www.bbc.com/news/articles/c5y4jzjxy7wko)
 
 PAY WALL [https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html](https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html)
+
+2026-12-16 During a dinner Trump told Chinese leader Xi Jinping he would continue to sell chips to China. 
+
+[https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi](https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi)
+
+[https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner)

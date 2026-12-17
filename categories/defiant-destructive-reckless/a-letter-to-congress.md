@@ -705,3 +705,7 @@ Please do not respond with slogans or partisan deflection. The American people d
 2026-12-10 SpaceX won the vote to build a $50BN Colossus 3 data center in Cochise County, AZ despite great opposition, even ignoring the Arizona Attorney General. 
 
 2026-12-14 Trump hosted the 2026 G20 summit at his Miami golf course. Trump was caught falling asleep several times during meetings as world leaders collectively urged Russian president Putin to end the war in Ukraine. Trump responded it takes two to tango, yet he banned Ukrainian leader Zelenskyy from attending. 
+
+2026-12-14 Unsealed court documents revealed that Meta planned to buy and destroy millions of books to train AI.
+
+2026-12-16 During a dinner Trump told Chinese leader Xi Jinping he would continue to sell chips to China. 

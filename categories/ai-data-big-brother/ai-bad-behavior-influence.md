@@ -398,3 +398,14 @@ FROM AUGUST 2025 [https://oecd.ai/en/incidents/2025-08-15-f635](https://oecd.ai/
 [https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986](https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986)
 
 [https://www.bbc.com/news/articles/cmlyeqd14d7qo](https://www.bbc.com/news/articles/cmlyeqd14d7qo)
+
+### 2026 December
+
+2026-12-16 OpenAI’s GPT 6.3 Astra can rebuild shredded documents, worked out words from the sound of keystrokes, and deciphered a hand-written message just from the sound of a pen.  Astra also guessed a phone’s PIN in roughly ten tries. 
+
+[https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-raises-concerns-piecing-together-230827612.html](https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-raises-concerns-piecing-together-230827612.html)
+
+[https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes](https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes)
+
+[https://www.youtube.com/watch?v=zJ9SMUfj66A&list=WL&index=1](https://www.youtube.com/watch?v=zJ9SMUfj66A&list=WL&index=1)
+

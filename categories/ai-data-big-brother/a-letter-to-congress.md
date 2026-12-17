@@ -615,3 +615,9 @@ Technology should serve the public—not become a tool for political retaliation
 2026-12-10 An AI-assisted cyberattack hacked into government databases and unemployment claims in 17 states. 
 
 2026-12-10 SpaceX won the vote to build a $50BN Colossus 3 data center in Cochise County, AZ despite great opposition, even ignoring the Arizona Attorney General. 
+
+2026-12-14 Unsealed court documents revealed that Meta planned to buy and destroy millions of books to train AI.
+
+2026-12-16 During a dinner Trump told Chinese leader Xi Jinping he would continue to sell chips to China. 
+
+2026-12-16 OpenAI’s GPT 6.3 Astra can rebuild shredded documents, worked out words from the sound of keystrokes, and deciphered a hand-written message just from the sound of a pen.  Astra also guessed a phone’s PIN in roughly ten tries. 

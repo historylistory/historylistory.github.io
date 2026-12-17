@@ -487,3 +487,5 @@ The examples that follow illustrate the basis for these concerns. Some are inclu
 2026-12-10 Uranium stocks were the strongest seen in decades. 
 
 2026-12-10 During a closed-door testimony, NVIDIA’s Jensen Huang discussed big tech involvement in counterintelligence and military use. In one part of the testimony Huang was asked, “is it fair to say that the military uses of your products are a little bit of a blind spot for you”, he replied, “Yes”.  However, weeks prior to this testimony he declared publicly the new NVIDIA DSX Superpod for war zones in partnership with Anduril, and later had an open forum with Department of Defense Emil Michael and Palantir’s Chief Infosec officer to discuss AI safety. 
+
+2026-12-16 During a dinner Trump told Chinese leader Xi Jinping he would continue to sell chips to China. 

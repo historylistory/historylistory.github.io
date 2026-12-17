@@ -246,3 +246,11 @@ APPLE & ALIBABA, AUGUST [https://www.reuters.com/business/retail-consumer/apple-
 
 [https://www.cnn.com/2026/11/20/china/trump-meeting-china-russia-power-rebalance-intl-hnk](https://www.cnn.com/2026/11/20/china/trump-meeting-china-russia-power-rebalance-intl-hnk)
 
+### 2026 December
+
+
+2026-12-16 During a dinner Trump told Chinese leader Xi Jinping he would continue to sell chips to China. 
+
+[https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi](https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi)
+
+[https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner)

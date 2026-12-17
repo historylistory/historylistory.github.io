@@ -293,3 +293,8 @@ WATCH [https://www.youtube.com/watch?v=Y-kiLFQFKF4&list=WL&index=5&t=5s](https:/
 
 [https://wisconsinexaminer.com/2026/12/10/hack-leads-wisconsin-to-shut-online-unemployment-claims-portal-shift-to-taking-calls/](https://wisconsinexaminer.com/2026/12/10/hack-leads-wisconsin-to-shut-online-unemployment-claims-portal-shift-to-taking-calls/)
 
+2026-12-16 During a dinner Trump told Chinese leader Xi Jinping he would continue to sell chips to China. 
+
+[https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi](https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi)
+
+[https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner)

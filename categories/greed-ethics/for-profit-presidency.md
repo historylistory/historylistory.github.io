@@ -309,3 +309,10 @@ FROM JAN 2026: [https://www.cnn.com/2026/01/23/business/donald-trump-jr-conflict
 
 [https://www.democracynow.org/2026/9/16/headlines/bloomberg_trump_made_nearly_28_700_stock_trades_in_17_month_more_than_all_of_congress](https://www.democracynow.org/2026/9/16/headlines/bloomberg_trump_made_nearly_28_700_stock_trades_in_17_month_more_than_all_of_congress)
 
+### 2026 December
+
+2026-12-16 During a dinner Trump told Chinese leader Xi Jinping he would continue to sell chips to China. 
+
+[https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi](https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi)
+
+[https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner)
