@@ -223,3 +223,13 @@ permalink: /categories/education/funding-retaliation-illegal-impoundment/
 
 [https://wng.org/sift/u-s-reading-scores-1788968351](https://wng.org/sift/u-s-reading-scores-1788968351)
 
+### 2026 December
+
+2026-12-16 As part of a national trend under the Trump administration, the Portland Oregon school board voted to close nine of their schools due to funding and enrollment issues. 
+
+[https://www.youtube.com/watch?v=WNUan3_7piU&list=WL&index=2](https://www.youtube.com/watch?v=WNUan3_7piU&list=WL&index=2)
+
+[https://katu.com/news/local/portland-public-schools-board-approves-school-closures](https://katu.com/news/local/portland-public-schools-board-approves-school-closures)
+
+[https://www.oregonlive.com/education/2026/12/heres-how-each-neighborhood-will-be-affected-by-portland-public-schools-closures.html](https://www.oregonlive.com/education/2026/12/heres-how-each-neighborhood-will-be-affected-by-portland-public-schools-closures.html)
+

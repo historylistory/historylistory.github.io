@@ -95,3 +95,13 @@ SUB WALL [https://www.nytimes.com/2026/07/31/us/politics/head-start-deregulation
 [https://www.wlwt.com/article/cincinnati-public-schools-safe-sleep-lot-homeless-families/69016370](https://www.wlwt.com/article/cincinnati-public-schools-safe-sleep-lot-homeless-families/69016370)
 
 [https://www.edweek.org/policy-politics/mcmahon-still-wants-to-relocate-special-ed-and-other-budget-hearing-takeaways/2026/04](https://www.edweek.org/policy-politics/mcmahon-still-wants-to-relocate-special-ed-and-other-budget-hearing-takeaways/2026/04)
+
+### 2026 December
+
+2026-12-16 As part of a national trend under the Trump administration, the Portland Oregon school board voted to close nine of their schools due to funding and enrollment issues. 
+
+[https://www.youtube.com/watch?v=WNUan3_7piU&list=WL&index=2](https://www.youtube.com/watch?v=WNUan3_7piU&list=WL&index=2)
+
+[https://katu.com/news/local/portland-public-schools-board-approves-school-closures](https://katu.com/news/local/portland-public-schools-board-approves-school-closures)
+
+[https://www.oregonlive.com/education/2026/12/heres-how-each-neighborhood-will-be-affected-by-portland-public-schools-closures.html](https://www.oregonlive.com/education/2026/12/heres-how-each-neighborhood-will-be-affected-by-portland-public-schools-closures.html)

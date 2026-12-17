@@ -1016,3 +1016,5 @@ Next
 ## 2026 December
 
 2026-12-05 Professor Maryam Tahmasebi, a woman who’s been held in Dilley with her son for 8 months, wrote about conditions to Connect on MS Now. 
+
+2026-12-16 A warrant for second degree murder was released to arrest the federal agent who murdered Alex Pretti. 

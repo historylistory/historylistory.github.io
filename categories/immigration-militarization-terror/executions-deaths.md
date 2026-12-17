@@ -457,3 +457,13 @@ PAY WALL [https://www.scmp.com/news/china/diplomacy/article/3366287/chinese-amer
 
 [https://www.timesofisrael.com/us-court-docs-show-administration-held-talks-with-iran-on-deporting-iranians-amid-the-war/](https://www.timesofisrael.com/us-court-docs-show-administration-held-talks-with-iran-on-deporting-iranians-amid-the-war/)
 
+### 2026 December
+
+2026-12-16 A warrant for second degree murder was released to arrest the federal agent who murdered Alex Pretti. 
+
+[https://www.youtube.com/watch?v=yxCoouolUbc&list=WL&index=3](https://www.youtube.com/watch?v=yxCoouolUbc&list=WL&index=3)
+
+[https://cis.org/Fishman/Border-Patrol-Agent-Charged-Murder-Alex-Pretti](https://cis.org/Fishman/Border-Patrol-Agent-Charged-Murder-Alex-Pretti)
+
+[https://www.pbs.org/newshour/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in](https://www.pbs.org/newshour/nation/minnesota-waits-to-see-if-the-immigration-officer-charged-in-alex-prettis-death-turns-himself-in)
+

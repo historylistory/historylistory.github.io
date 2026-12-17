@@ -452,3 +452,10 @@ THE VIDEO [https://www.youtube.com/watch?v=RZ2umzGWmQY&list=WL&index=1](https://
 15) UNKNOWN DATE: “If you are still claiming this is a ‘lump of cells’ you’re a retard and a liar…”
 16) UNKNOWN DATE: “Another arrest for the Jan 6 intrusion into the capitol. So strange how SO MANY of them are turning out to be Democrat and BLM, right?...”
 17) PENTAGON STATEMENT, “Mr. Higgins is a valued member of the Secretary’s team and does an outstanding job serving as a Senior Advisor. He has been completely focused on the spiritual health of our troops and the historic establishment of the Office of Religious Affairs”. Sean Parnell
+
+
+
+## 2026 December
+
+2026-12-14 The Supreme Court allowed a law requiring public schools in Texas and Louisiana to display the Ten Commandments. 
+

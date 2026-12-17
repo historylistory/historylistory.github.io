@@ -1,9 +1,9 @@
 ---
 layout: subcategory
-title: Threats of RETALIATION
+title: Retaliation & Illegal Impoundment
 category_slug: bully-threaten-sue-fire
-subcategory_slug: threats-of-retaliation
-permalink: /categories/bully-threaten-sue-fire/threats-of-retaliation/
+subcategory_slug: retaliation-illegal-impoundment
+permalink: /categories/bully-threaten-sue-fire/retaliation-illegal-impoundment/
 ---
 
 ### 2020
@@ -874,3 +874,14 @@ TIMESTAMP 00:01 [https://www.youtube.com/watch?v=eE7c1I6glks&list=WL&index=2](ht
 [https://www.axios.com/2026/11/08/todd-blanche-doj-prosecuting-democrats-oversight](https://www.axios.com/2026/11/08/todd-blanche-doj-prosecuting-democrats-oversight)
 
 [https://www.ms.now/news/todd-blanche-threat-prosecution-democrats-impeachment-trump](https://www.ms.now/news/todd-blanche-threat-prosecution-democrats-impeachment-trump)
+
+### 2026 December
+
+2026-12-16 The Trump administration withheld disaster aid from Minnesota. 
+
+[https://www.fox9.com/news/fema-aid-cutoff-state-local-officials-looking-answers-minnesotans-recover-disasters-dec-16-2026](https://www.fox9.com/news/fema-aid-cutoff-state-local-officials-looking-answers-minnesotans-recover-disasters-dec-16-2026)
+
+[https://www.yahoo.com/news/politics/articles/trump-administration-cuts-off-disaster-022311981.html?guccounter=1](https://www.yahoo.com/news/politics/articles/trump-administration-cuts-off-disaster-022311981.html?guccounter=1)
+
+[https://www.cbsnews.com/minnesota/news/fema-suspends-minnesota-disaster-aid-trump-administration/](https://www.cbsnews.com/minnesota/news/fema-suspends-minnesota-disaster-aid-trump-administration/)
+

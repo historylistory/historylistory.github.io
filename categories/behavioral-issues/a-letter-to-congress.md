@@ -792,3 +792,7 @@ doing your job ‘ then what are you gonna do when Al Qaeda shows up at the airp
 2026-11-22 In an effort to create affordable healthcare for Americans, El-Sayed proposed “TrumpCare”, offering to give Trump credit for Medicare for all. El-Sayed appealed to Trump’s ego with both the naming of the proposal, and a gold card for carriers. After this, Trump reposted the proposal on social media and said he’d like to work with Democrats on this. 
 
 2026-11-27 GOP candidate Anthony Constantino released an AI-generated music video featuring a tuxedo-wearing frog singing “I’m not gay” repeatedly over photos of him and political graphics. 
+
+## 2026 December
+
+2026-12-14 Trump hosted the 2026 G20 summit at his Miami golf course. Trump was caught falling asleep several times during meetings as world leaders collectively urged Russian president Putin to end the war in Ukraine. Trump responded it takes two to tango, yet he banned Ukrainian leader Zelenskyy from attending. 

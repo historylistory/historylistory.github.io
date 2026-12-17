@@ -1248,3 +1248,15 @@ PAY WALL [https://www.washingtonpost.com/national-security/2026/11/24/hackers-br
 [https://www.militarytimes.com/opinion/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/](https://www.militarytimes.com/opinion/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/)
 
 [https://www.cnn.com/2026/12/08/politics/trump-friendly-fire-pentagon-rebrand](https://www.cnn.com/2026/12/08/politics/trump-friendly-fire-pentagon-rebrand)
+
+2026-12-14 Trump hosted the 2026 G20 summit at his Miami golf course. Trump was caught falling asleep several times during meetings as world leaders collectively urged Russian president Putin to end the war in Ukraine. Trump responded it takes two to tango, yet he banned Ukrainian leader Zelenskyy from attending. 
+
+[https://newrepublic.com/post/219108/trump-resort-ceiling-collapses-world-leader-speaks-g20-summit](https://newrepublic.com/post/219108/trump-resort-ceiling-collapses-world-leader-speaks-g20-summit)
+
+[https://apnews.com/photo-gallery/trump-opens-g20-summit-florida-golf-club-leaders-focus-trade-wars-photos-d9057ca4c8104a34b9c1d36faf0f878a](https://apnews.com/photo-gallery/trump-opens-g20-summit-florida-golf-club-leaders-focus-trade-wars-photos-d9057ca4c8104a34b9c1d36faf0f878a)
+
+[https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363](https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363)
+
+[https://www.bbc.com/news/articles/c5y4jzjxy7wko](https://www.bbc.com/news/articles/c5y4jzjxy7wko)
+
+PAY WALL [https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html](https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html)

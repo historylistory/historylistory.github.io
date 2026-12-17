@@ -230,3 +230,11 @@ h[ttps://www.houstonpublicmedia.org/articles/education/2026/06/26/555733/bible-t
 [https://www.nytimes.com/athletic/7500092/2026/08/07/trump-patriot-games-schedule-events-lineup/](https://www.nytimes.com/athletic/7500092/2026/08/07/trump-patriot-games-schedule-events-lineup/)
 
 [https://www.thedailybeast.com/trumps-patriot-games-athletes-spill-embarrassing-details/](https://www.thedailybeast.com/trumps-patriot-games-athletes-spill-embarrassing-details/)
+
+### 2026 December
+
+2026-12-14 The Supreme Court allowed a law requiring public schools in Texas and Louisiana to display the Ten Commandments. 
+
+[https://www.youtube.com/watch?v=iCBl3UIUq54&list=WL&index=6](https://www.youtube.com/watch?v=iCBl3UIUq54&list=WL&index=6)
+
+[https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools](https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools)

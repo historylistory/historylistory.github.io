@@ -169,3 +169,11 @@ https://www.interfaithalliance.org/post/interfaith-alliance-welcomes-permanent-i
 
 [https://www.ksnt.com/news/national/church-faces-pushback-over-skit-depicting-devil-executed-by-firing-squad-at-youth-event/](https://www.ksnt.com/news/national/church-faces-pushback-over-skit-depicting-devil-executed-by-firing-squad-at-youth-event/)
 
+### 2026 December
+
+2026-12-14 The Supreme Court allowed a law requiring public schools in Texas and Louisiana to display the Ten Commandments. 
+
+[https://www.youtube.com/watch?v=iCBl3UIUq54&list=WL&index=6](https://www.youtube.com/watch?v=iCBl3UIUq54&list=WL&index=6)
+
+[https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools](https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools)
+

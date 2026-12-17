@@ -374,8 +374,14 @@ Taken together, these actions represent an effort to politicize education, restr
 
 2026-09-08 Chicago opened doors to a teacherless, AI-driven school called Alpha. 
 
-### 2026 October
+## 2026 October
 
 
 2026-10-05 PEN America reported that conservatives banned nearly 12000 books from public schools since 2025, with 8100 of them in Texas and 3200 in Florida.
 
+
+## 2026 December
+
+2026-12-14 The Supreme Court allowed a law requiring public schools in Texas and Louisiana to display the Ten Commandments. 
+
+2026-12-16 As part of a national trend under the Trump administration, the Portland Oregon school board voted to close nine of their schools due to funding and enrollment issues. 

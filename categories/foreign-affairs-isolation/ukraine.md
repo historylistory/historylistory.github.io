@@ -385,3 +385,17 @@ IRAN AND RUSSIA [https://www.president.gov.ua/en/news/volodimir-zelenskij-doruch
 [https://time.com/article/2026/11/12/ukraine-russia-peace-deal-talks-putin-zelensky-witkoff-kushner/](https://time.com/article/2026/11/12/ukraine-russia-peace-deal-talks-putin-zelensky-witkoff-kushner/)
 
 [https://www.politico.com/news/2026/11/12/us-envoys-witkoff-and-kushner-meet-putin-in-moscow](https://www.politico.com/news/2026/11/12/us-envoys-witkoff-and-kushner-meet-putin-in-moscow)
+
+### 2026 December
+
+2026-12-14 Trump hosted the 2026 G20 summit at his Miami golf course. Trump was caught falling asleep several times during meetings as world leaders collectively urged Russian president Putin to end the war in Ukraine. Trump responded it takes two to tango, yet he banned Ukrainian leader Zelenskyy from attending. 
+
+[https://newrepublic.com/post/219108/trump-resort-ceiling-collapses-world-leader-speaks-g20-summit](https://newrepublic.com/post/219108/trump-resort-ceiling-collapses-world-leader-speaks-g20-summit)
+
+[https://apnews.com/photo-gallery/trump-opens-g20-summit-florida-golf-club-leaders-focus-trade-wars-photos-d9057ca4c8104a34b9c1d36faf0f878a](https://apnews.com/photo-gallery/trump-opens-g20-summit-florida-golf-club-leaders-focus-trade-wars-photos-d9057ca4c8104a34b9c1d36faf0f878a)
+
+[https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363](https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363)
+
+[https://www.bbc.com/news/articles/c5y4jzjxy7wko](https://www.bbc.com/news/articles/c5y4jzjxy7wko)
+
+PAY WALL [https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html](https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html)
